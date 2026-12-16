@@ -11,7 +11,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SERIES = ROOT / "out" / "series-v2"
 OUT = SERIES / "gallery.html"
-COPY = ROOT.parents[2] / "deliverables" / "preview-v2.html"
+NESTED = ROOT.parent.name == "skills" and ROOT.parent.parent.name == ".zcode"
+DELIV = ROOT.parents[2] if NESTED else ROOT
+COPY = DELIV / "deliverables" / "preview-v2.html"
 
 
 def main() -> int:

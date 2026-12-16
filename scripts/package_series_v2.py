@@ -12,7 +12,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 SERIES = ROOT / "out" / "series-v2"
 EXAMPLES = ROOT / "examples" / "v2"
-OUT = ROOT.parents[2] / "deliverables" / "wechat-svg-ai-series-v2.zip"
+NESTED = ROOT.parent.name == "skills" and ROOT.parent.parent.name == ".zcode"
+DELIV = ROOT.parents[2] if NESTED else ROOT
+OUT = DELIV / "deliverables" / "wechat-svg-ai-series-v2.zip"
 
 
 def main() -> int:

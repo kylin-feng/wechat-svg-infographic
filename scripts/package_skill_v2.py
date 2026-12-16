@@ -8,7 +8,9 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT.parents[2] / "deliverables" / "wechat-svg-infographic-v2.zip"
+NESTED = ROOT.parent.name == "skills" and ROOT.parent.parent.name == ".zcode"
+DELIV = ROOT.parents[2] if NESTED else ROOT
+OUT = DELIV / "deliverables" / "wechat-svg-infographic-v2.zip"
 
 
 def main() -> int:
