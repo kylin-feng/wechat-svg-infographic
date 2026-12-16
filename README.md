@@ -26,7 +26,7 @@
 <tr><td align="center" width="20%"><a href="out/series-v2/06-llm-training.svg"><img src="docs/images/06-llm-training.png" width="170" alt="LLM 从预训练到部署的 6 个阶段"></a><br><sub><b>06</b> · LLM 从预训练到部署的 6 个阶段</sub><br><sub>timeline</sub><br><sub>预训练、SFT、奖励模型、RLHF/DPO、评估、上线</sub></td><td align="center" width="20%"><a href="out/series-v2/07-overfitting.svg"><img src="docs/images/07-overfitting.png" width="170" alt="过拟合 vs 正则化"></a><br><sub><b>07</b> · 过拟合 vs 正则化</sub><br><sub>before_after</sub><br><sub>训练/验证曲线分叉与正则化拉回</sub></td><td align="center" width="20%"><a href="out/series-v2/08-transformer.svg"><img src="docs/images/08-transformer.png" width="170" alt="Transformer 的 8 个部件"></a><br><sub><b>08</b> · Transformer 的 8 个部件</sub><br><sub>grid8</sub><br><sub>词嵌入、位置编码、多头注意力、残差/归一化、FFN、旁路、Softmax、输出头</sub></td><td align="center" width="20%"><a href="out/series-v2/09-attention.svg"><img src="docs/images/09-attention.png" width="170" alt="注意力机制的 6 个关键点"></a><br><sub><b>09</b> · 注意力机制的 6 个关键点</sub><br><sub>grid6</sub><br><sub>Q/K/V、缩放点积、多头、因果掩码、KV 缓存、n² 复杂度</sub></td><td align="center" width="20%"><a href="out/series-v2/10-distributed-training.svg"><img src="docs/images/10-distributed-training.png" width="170" alt="分布式训练的 8 种方法"></a><br><sub><b>10</b> · 分布式训练的 8 种方法</sub><br><sub>grid8</sub><br><sub>数据/张量/流水/序列并行、ZeRO、FSDP、梯度累积、通信重叠</sub></td></tr>
 </table>
 
-<sub>数值与轨迹来自参考图或演示数据，不是实测结论。点击任意图打开 SVG；全部动图预览见 [gallery.html](out/series-v2/gallery.html)。</sub>
+<sub>数值与轨迹来自参考图或演示数据，不是实测结论。点击任意图打开 SVG；全部动图预览见 [在线预览](https://aigcbox.com.cn/works/wechat-svg-infographic/preview.html)。</sub>
 
 ## 为什么这次不一样
 
