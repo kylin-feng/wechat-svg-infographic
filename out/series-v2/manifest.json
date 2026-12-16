@@ -33,9 +33,9 @@
       "template": "grid6",
       "svg": "out/series-v2/03-gradient-descent.svg",
       "preview": "out/series-v2/03-gradient-descent.html",
-      "bytes": 19844,
-      "elements": 226,
-      "animations": 33,
+      "bytes": 23823,
+      "elements": 268,
+      "animations": 40,
       "check": "PASS"
     },
     {
@@ -105,8 +105,8 @@
       "template": "grid6",
       "svg": "out/series-v2/09-attention.svg",
       "preview": "out/series-v2/09-attention.html",
-      "bytes": 29486,
-      "elements": 380,
+      "bytes": 28687,
+      "elements": 351,
       "animations": 39,
       "check": "PASS"
     },
