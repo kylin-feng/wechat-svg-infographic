@@ -34,7 +34,7 @@
 
 ### 0.2 实跑了什么
 
-命令的 cwd 以每条命令前的 `cd` 为准；未写 `cd` 的从 workspace 根 `C:/Users/FengQ/.zcode/workspace/draft-2fe72ab7-e8a3-4feb-ab4f-4163572903b7` 执行。
+命令的 cwd 以每条命令前的 `cd` 为准；未写 `cd` 的从 workspace 根 `<workspace>` 执行。
 
 1. 引擎自检：
 
@@ -76,7 +76,7 @@ grep -o 'font-size="[0-9][0-9.]*"' demo/mindmap.svg | sort | uniq -c
 5. 七套布局的几何/审计预演（临时脚本，不随 skill 交付）：
 
 ```
-cd C:/Users/FengQ/AppData/Local/Temp/svgkit-plan-probe
+cd <tmp>/svgkit-plan-probe
 python -X utf8 -I probe.py
 ```
 
