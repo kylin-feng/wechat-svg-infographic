@@ -1,0 +1,80 @@
+{
+  "kicker": "TRANSFORMER/08",
+  "title": "Transformer 的 8 个部件",
+  "subtitle": "从输入到输出 · 逐格一句直觉",
+  "sample_data": true,
+  "cards": [
+    {
+      "no": "01",
+      "title": "词嵌入",
+      "en": "Token Embedding",
+      "tag": "输入",
+      "visual": "swimlane",
+      "visual_data": {"kind": "embed"},
+      "takeaway": ["查表把词变向量，", "同词同向量"]
+    },
+    {
+      "no": "02",
+      "title": "位置编码",
+      "en": "Positional Encoding",
+      "tag": "顺序",
+      "visual": "swimlane",
+      "visual_data": {"kind": "position"},
+      "takeaway": ["把位置注入表示，", "知道谁前谁后"]
+    },
+    {
+      "no": "03",
+      "title": "多头注意力",
+      "en": "Multi-Head Attention",
+      "tag": "上下文",
+      "visual": "node_fan",
+      "visual_data": {"kind": "heads"},
+      "takeaway": ["每头独立 K/V，", "并行看不同关系"]
+    },
+    {
+      "no": "04",
+      "title": "残差与归一化",
+      "en": "Add & Norm",
+      "tag": "稳定",
+      "visual": "swimlane",
+      "visual_data": {"kind": "addnorm"},
+      "takeaway": ["先加残差再归一", "训练更稳"]
+    },
+    {
+      "no": "05",
+      "title": "前馈网络",
+      "en": "Feed Forward",
+      "tag": "非线性",
+      "visual": "swimlane",
+      "visual_data": {"kind": "ffn"},
+      "takeaway": ["逐位置过一层", "中间加非线性"]
+    },
+    {
+      "no": "06",
+      "title": "残差旁路",
+      "en": "Residual",
+      "tag": "梯度",
+      "visual": "swimlane",
+      "visual_data": {"kind": "residual"},
+      "takeaway": ["留条直连通路，", "梯度一路回传"]
+    },
+    {
+      "no": "07",
+      "title": "分数变概率",
+      "en": "Softmax",
+      "tag": "概率",
+      "visual": "precision_cols",
+      "visual_data": {"kind": "softmax"},
+      "takeaway": ["分数压成概率", "拉大差距再采样"]
+    },
+    {
+      "no": "08",
+      "title": "输出头",
+      "en": "Output Head",
+      "tag": "输出",
+      "visual": "precision_cols",
+      "visual_data": {"kind": "head"},
+      "takeaway": ["预测下一个 token，", "给出词表分布"]
+    }
+  ]
+}

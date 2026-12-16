@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1320" viewBox="0 0 750 1320" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>四种后训练方法对比</title>
+<rect x="0" y="0" width="750" height="1320" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1290" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1290" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">POST-TRAIN / 04</text>
+<text x="36" y="124" font-size="44" fill="#20241F" font-weight="700">四种后训练方法对比</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">SFT、离线蒸馏、OPD、GRPO · 示例数据</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">04</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;348 0;348 0;0 528;0 528;348 528;348 528;348 528" keyTimes="0.00000;0.20500;0.25000;0.45500;0.50000;0.70500;0.75000;0.95500;1.00000" dur="16s" repeatCount="indefinite"/>
+<rect x="30" y="194" width="342" height="522" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="194" width="342" height="522" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="200" width="330" height="510" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="170.5" y="216" width="61" height="30" rx="8" fill="#2F6FD0"/>
+<text x="201" y="238.2" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle">SFT</text>
+<text x="201" y="288" font-size="27" fill="#20241F" text-anchor="middle">L = -Σ log πθ(y_t)</text>
+<text x="201" y="318" font-size="27" fill="#20241F" text-anchor="middle">y ~ 人工示范</text>
+<circle cx="59" cy="354" r="5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<text x="70" y="360" font-size="20" fill="#20241F">推高</text>
+<circle cx="135" cy="354" r="5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<text x="146" y="360" font-size="20" fill="#20241F">压低</text>
+<circle cx="211" cy="354" r="5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<text x="222" y="360" font-size="20" fill="#20241F">几乎没推</text>
+<text x="348" y="384" font-size="20" fill="#20241F" text-anchor="end">成功率 66%</text>
+<line x1="54" y1="397" x2="348" y2="397" stroke="#EEE7D9" stroke-width="6" stroke-linecap="round"/>
+<line x1="54" y1="397" x2="348" y2="397" stroke="#2F6FD0" stroke-width="6" stroke-linecap="round" stroke-dasharray="294" stroke-dashoffset="294"><animate attributeName="stroke-dashoffset" values="294;294;99.96;99.96" keyTimes="0;0.025000;0.100000;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="83.4" y1="424.75" x2="142.2" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="424.75" x2="201" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="424.75" x2="259.8" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="424.75" x2="318.6" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="462.25" x2="142.2" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="462.25" x2="201" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="462.25" x2="259.8" y2="462.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="462.25" x2="318.6" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="499.75" x2="142.2" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="499.75" x2="201" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="499.75" x2="259.8" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="499.75" x2="318.6" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="537.25" x2="142.2" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="537.25" x2="201" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="537.25" x2="259.8" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="537.25" x2="318.6" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="424.75" x2="83.4" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="424.75" x2="142.2" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="424.75" x2="201" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="424.75" x2="259.8" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="318.6" y1="424.75" x2="318.6" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="462.25" x2="83.4" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="462.25" x2="142.2" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="462.25" x2="201" y2="499.75" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="462.25" x2="259.8" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="318.6" y1="462.25" x2="318.6" y2="499.75" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="499.75" x2="83.4" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="499.75" x2="142.2" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="499.75" x2="201" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="499.75" x2="259.8" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="318.6" y1="499.75" x2="318.6" y2="537.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<circle cx="83.4" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="259.8" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="83.4" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="259.8" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="83.4" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="259.8" cy="499.75" r="6.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="83.4" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="259.8" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<line x1="58" y1="654" x2="344" y2="654" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="58" y1="576" x2="58" y2="654" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="58" y1="576" x2="344" y2="576" stroke="#6F6555" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M58 650.88 L153.3333 646.2 L248.6667 602.52 L344 598.62" fill="none" stroke="#2F6FD0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="344" cy="598.62" r="4" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="2"/>
+<text x="54" y="564" font-size="18" fill="#5F5A50">成功率</text>
+<text x="348" y="564" font-size="18" fill="#5F5A50" text-anchor="end">虚线=老师 100%</text>
+<text x="58" y="668" font-size="18" fill="#6F6555">0</text>
+<text x="201" y="668" font-size="18" fill="#6F6555" text-anchor="middle">30</text>
+<text x="344" y="668" font-size="18" fill="#6F6555" text-anchor="end">60 步</text>
+<text x="54" y="690" font-size="20" fill="#5F5A50">边色=结果 · 大点=常走</text>
+<rect x="384" y="200" width="330" height="510" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="495" y="216" width="108" height="30" rx="8" fill="#6B4BB8"/>
+<text x="549" y="238.2" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle">离线蒸馏</text>
+<text x="549" y="288" font-size="27" fill="#20241F" text-anchor="middle">L = Σ KL(π_T || πθ)</text>
+<text x="549" y="318" font-size="27" fill="#20241F" text-anchor="middle">y ~ π_T（老师轨迹）</text>
+<circle cx="407" cy="354" r="5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<text x="418" y="360" font-size="20" fill="#20241F">推高</text>
+<circle cx="483" cy="354" r="5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<text x="494" y="360" font-size="20" fill="#20241F">压低</text>
+<circle cx="559" cy="354" r="5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<text x="570" y="360" font-size="20" fill="#20241F">几乎没推</text>
+<text x="696" y="384" font-size="20" fill="#20241F" text-anchor="end">成功率 67%</text>
+<line x1="402" y1="397" x2="696" y2="397" stroke="#EEE7D9" stroke-width="6" stroke-linecap="round"/>
+<line x1="402" y1="397" x2="696" y2="397" stroke="#6B4BB8" stroke-width="6" stroke-linecap="round" stroke-dasharray="294" stroke-dashoffset="294"><animate attributeName="stroke-dashoffset" values="294;294;97.02;97.02" keyTimes="0;0.275000;0.350000;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="431.4" y1="424.75" x2="490.2" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="424.75" x2="549" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="424.75" x2="607.8" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="424.75" x2="666.6" y2="424.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="462.25" x2="490.2" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="462.25" x2="549" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="462.25" x2="607.8" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="462.25" x2="666.6" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="499.75" x2="490.2" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="499.75" x2="549" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="499.75" x2="607.8" y2="499.75" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="499.75" x2="666.6" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="537.25" x2="490.2" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="537.25" x2="549" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="537.25" x2="607.8" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="537.25" x2="666.6" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="424.75" x2="431.4" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="424.75" x2="490.2" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="424.75" x2="549" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="424.75" x2="607.8" y2="462.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="666.6" y1="424.75" x2="666.6" y2="462.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="462.25" x2="431.4" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="462.25" x2="490.2" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="462.25" x2="549" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="462.25" x2="607.8" y2="499.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="666.6" y1="462.25" x2="666.6" y2="499.75" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="499.75" x2="431.4" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="499.75" x2="490.2" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="499.75" x2="549" y2="537.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="499.75" x2="607.8" y2="537.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="666.6" y1="499.75" x2="666.6" y2="537.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<circle cx="431.4" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="607.8" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="424.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="431.4" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="607.8" cy="462.25" r="6.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="462.25" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="431.4" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="607.8" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="499.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="431.4" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="607.8" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="537.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<line x1="406" y1="654" x2="692" y2="654" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="406" y1="576" x2="406" y2="654" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="406" y1="576" x2="692" y2="576" stroke="#6F6555" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M406 651.66 L501.3333 646.98 L596.6667 601.74 L692 597.84" fill="none" stroke="#6B4BB8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="692" cy="597.84" r="4" fill="#6B4BB8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="402" y="564" font-size="18" fill="#5F5A50">成功率</text>
+<text x="696" y="564" font-size="18" fill="#5F5A50" text-anchor="end">虚线=老师 100%</text>
+<text x="406" y="668" font-size="18" fill="#6F6555">0</text>
+<text x="549" y="668" font-size="18" fill="#6F6555" text-anchor="middle">30</text>
+<text x="692" y="668" font-size="18" fill="#6F6555" text-anchor="end">60 步</text>
+<text x="402" y="690" font-size="20" fill="#5F5A50">边色=结果 · 大点=常走</text>
+<rect x="36" y="728" width="330" height="510" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="170.5" y="744" width="61" height="30" rx="8" fill="#C0492F"/>
+<text x="201" y="766.2" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle">OPD</text>
+<text x="201" y="816" font-size="27" fill="#20241F" text-anchor="middle">L = Σ KL(πθ || π_T)</text>
+<text x="201" y="846" font-size="27" fill="#20241F" text-anchor="middle">y ~ πθ（学生轨迹）</text>
+<circle cx="59" cy="882" r="5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<text x="70" y="888" font-size="20" fill="#20241F">推高</text>
+<circle cx="135" cy="882" r="5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<text x="146" y="888" font-size="20" fill="#20241F">压低</text>
+<circle cx="211" cy="882" r="5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<text x="222" y="888" font-size="20" fill="#20241F">几乎没推</text>
+<text x="348" y="912" font-size="20" fill="#20241F" text-anchor="end">成功率 89%</text>
+<line x1="54" y1="925" x2="348" y2="925" stroke="#EEE7D9" stroke-width="6" stroke-linecap="round"/>
+<line x1="54" y1="925" x2="348" y2="925" stroke="#C0492F" stroke-width="6" stroke-linecap="round" stroke-dasharray="294" stroke-dashoffset="294"><animate attributeName="stroke-dashoffset" values="294;294;32.34;32.34" keyTimes="0;0.525000;0.600000;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="83.4" y1="952.75" x2="142.2" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="952.75" x2="201" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="952.75" x2="259.8" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="952.75" x2="318.6" y2="952.75" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="990.25" x2="142.2" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="990.25" x2="201" y2="990.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="990.25" x2="259.8" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="990.25" x2="318.6" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="1027.75" x2="142.2" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="1027.75" x2="201" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="1027.75" x2="259.8" y2="1027.75" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="1027.75" x2="318.6" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="1065.25" x2="142.2" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="1065.25" x2="201" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="1065.25" x2="259.8" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="1065.25" x2="318.6" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="952.75" x2="83.4" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="952.75" x2="142.2" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="952.75" x2="201" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="952.75" x2="259.8" y2="990.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="318.6" y1="952.75" x2="318.6" y2="990.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="990.25" x2="83.4" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="990.25" x2="142.2" y2="1027.75" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="990.25" x2="201" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="990.25" x2="259.8" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="318.6" y1="990.25" x2="318.6" y2="1027.75" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="83.4" y1="1027.75" x2="83.4" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="142.2" y1="1027.75" x2="142.2" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="201" y1="1027.75" x2="201" y2="1065.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="259.8" y1="1027.75" x2="259.8" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="318.6" y1="1027.75" x2="318.6" y2="1065.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<circle cx="83.4" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="259.8" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="318.6" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="83.4" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="201" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="259.8" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="83.4" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="259.8" cy="1027.75" r="6.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="83.4" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="142.2" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="201" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="259.8" cy="1065.25" r="6.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="318.6" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<line x1="58" y1="1182" x2="344" y2="1182" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="58" y1="1104" x2="58" y2="1182" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="58" y1="1104" x2="344" y2="1104" stroke="#6F6555" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M58 1178.1 L153.3333 1152.36 L248.6667 1112.58 L344 1112.58" fill="none" stroke="#C0492F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="344" cy="1112.58" r="4" fill="#C0492F" stroke="#FFFFFF" stroke-width="2"/>
+<text x="54" y="1092" font-size="18" fill="#5F5A50">成功率</text>
+<text x="348" y="1092" font-size="18" fill="#5F5A50" text-anchor="end">虚线=老师 100%</text>
+<text x="58" y="1196" font-size="18" fill="#6F6555">0</text>
+<text x="201" y="1196" font-size="18" fill="#6F6555" text-anchor="middle">30</text>
+<text x="344" y="1196" font-size="18" fill="#6F6555" text-anchor="end">60 步</text>
+<text x="54" y="1218" font-size="20" fill="#5F5A50">边色=结果 · 大点=常走</text>
+<rect x="384" y="728" width="330" height="510" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="513" y="744" width="72" height="30" rx="8" fill="#2C6E7A"/>
+<text x="549" y="766.2" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle">GRPO</text>
+<text x="549" y="816" font-size="27" fill="#20241F" text-anchor="middle">L = -Σ A_i log πθ(y)</text>
+<text x="549" y="846" font-size="27" fill="#20241F" text-anchor="middle">y_i ~ πθ（学生轨迹）</text>
+<circle cx="407" cy="882" r="5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<text x="418" y="888" font-size="20" fill="#20241F">推高</text>
+<circle cx="483" cy="882" r="5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<text x="494" y="888" font-size="20" fill="#20241F">压低</text>
+<circle cx="559" cy="882" r="5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<text x="570" y="888" font-size="20" fill="#20241F">几乎没推</text>
+<text x="696" y="912" font-size="20" fill="#20241F" text-anchor="end">成功率 66%</text>
+<line x1="402" y1="925" x2="696" y2="925" stroke="#EEE7D9" stroke-width="6" stroke-linecap="round"/>
+<line x1="402" y1="925" x2="696" y2="925" stroke="#2C6E7A" stroke-width="6" stroke-linecap="round" stroke-dasharray="294" stroke-dashoffset="294"><animate attributeName="stroke-dashoffset" values="294;294;99.96;99.96" keyTimes="0;0.775000;0.850000;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="431.4" y1="952.75" x2="490.2" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="952.75" x2="549" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="952.75" x2="607.8" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="952.75" x2="666.6" y2="952.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="990.25" x2="490.2" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="990.25" x2="549" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="990.25" x2="607.8" y2="990.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="990.25" x2="666.6" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="1027.75" x2="490.2" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="1027.75" x2="549" y2="1027.75" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="1027.75" x2="607.8" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="1027.75" x2="666.6" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="1065.25" x2="490.2" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="1065.25" x2="549" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="1065.25" x2="607.8" y2="1065.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="1065.25" x2="666.6" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="952.75" x2="431.4" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="952.75" x2="490.2" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="952.75" x2="549" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="952.75" x2="607.8" y2="990.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="666.6" y1="952.75" x2="666.6" y2="990.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="990.25" x2="431.4" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="990.25" x2="490.2" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="990.25" x2="549" y2="1027.75" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="990.25" x2="607.8" y2="1027.75" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="666.6" y1="990.25" x2="666.6" y2="1027.75" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="431.4" y1="1027.75" x2="431.4" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="490.2" y1="1027.75" x2="490.2" y2="1065.25" stroke="#C0492F" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="549" y1="1027.75" x2="549" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="607.8" y1="1027.75" x2="607.8" y2="1065.25" stroke="#5F5A50" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<line x1="666.6" y1="1027.75" x2="666.6" y2="1065.25" stroke="#1F7A5A" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<circle cx="431.4" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="607.8" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="952.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="431.4" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="607.8" cy="990.25" r="6.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="990.25" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="431.4" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="549" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="607.8" cy="1027.75" r="6.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="1027.75" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="431.4" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="490.2" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="549" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#C0492F" stroke-width="2"/>
+<circle cx="607.8" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<circle cx="666.6" cy="1065.25" r="4.5" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<line x1="406" y1="1182" x2="692" y2="1182" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="406" y1="1104" x2="406" y2="1182" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="406" y1="1104" x2="692" y2="1104" stroke="#6F6555" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M406 1180.44 L501.3333 1172.64 L596.6667 1130.52 L692 1130.52" fill="none" stroke="#2C6E7A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="692" cy="1130.52" r="4" fill="#2C6E7A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="402" y="1092" font-size="18" fill="#5F5A50">成功率</text>
+<text x="696" y="1092" font-size="18" fill="#5F5A50" text-anchor="end">虚线=老师 100%</text>
+<text x="406" y="1196" font-size="18" fill="#6F6555">0</text>
+<text x="549" y="1196" font-size="18" fill="#6F6555" text-anchor="middle">30</text>
+<text x="692" y="1196" font-size="18" fill="#6F6555" text-anchor="end">60 步</text>
+<text x="402" y="1218" font-size="20" fill="#5F5A50">边色=结果 · 大点=常走</text>
+<line x1="36" y1="1262" x2="714" y2="1262" stroke="#E7DFCF" stroke-width="1"/>
+<circle cx="36" cy="1278" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="1;0.22;0.22;0.22" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="16s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="58" cy="1278" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;1;0.22;0.22" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="16s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1278" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;1;0.22" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="16s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="102" cy="1278" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;1" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="16s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<text x="714" y="1282" font-size="20" fill="#5F5A50" font-weight="500" text-anchor="end">示例数据 · 非实测</text>
+</svg>

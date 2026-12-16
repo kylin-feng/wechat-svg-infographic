@@ -1,0 +1,239 @@
+{
+  "skill": "wechat-svg-infographic",
+  "manifest_version": 1,
+  "generated_at": "2026-12-16T09:56:14+00:00",
+  "python": "3.12.6",
+  "strict": true,
+  "check_contract": "check: generate.run_one strict=True (check_markup + check_audit); check_svg: validate.analyze(written file), the same function scripts/check_svg.py calls",
+  "templates": [
+    {
+      "name": "before_after",
+      "template_title": "前后对比",
+      "content": "examples/before_after.json",
+      "svg": "out/before_after.svg",
+      "html": "out/before_after.html",
+      "bytes": 10884,
+      "size_kb": 10.6,
+      "elements": 124,
+      "animations": 14,
+      "texts": 44,
+      "text_chars": 292,
+      "cards": 4,
+      "expected_cards": 4,
+      "clickables": 4,
+      "body_345": 12.42,
+      "html_bytes": 23915,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "compare4",
+      "template_title": "四宫格方案对比",
+      "content": "examples/compare4.json",
+      "svg": "out/compare4.svg",
+      "html": "out/compare4.html",
+      "bytes": 35040,
+      "size_kb": 34.2,
+      "elements": 332,
+      "animations": 9,
+      "texts": 57,
+      "text_chars": 336,
+      "cards": 4,
+      "expected_cards": 4,
+      "clickables": 0,
+      "body_345": 12.42,
+      "html_bytes": 72214,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "grid6",
+      "template_title": "六格教学图",
+      "content": "examples/grid6.json",
+      "svg": "out/grid6.svg",
+      "html": "out/grid6.html",
+      "bytes": 17476,
+      "size_kb": 17.1,
+      "elements": 205,
+      "animations": 26,
+      "texts": 71,
+      "text_chars": 350,
+      "cards": 6,
+      "expected_cards": 6,
+      "clickables": 6,
+      "body_345": 12.42,
+      "html_bytes": 37078,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "grid8",
+      "template_title": "八格技术图解",
+      "content": "examples/grid8.json",
+      "svg": "out/grid8.svg",
+      "html": "out/grid8.html",
+      "bytes": 19127,
+      "size_kb": 18.7,
+      "elements": 218,
+      "animations": 9,
+      "texts": 67,
+      "text_chars": 349,
+      "cards": 8,
+      "expected_cards": 8,
+      "clickables": 0,
+      "body_345": 12.42,
+      "html_bytes": 40379,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "mindmap",
+      "template_title": "动态思维导图",
+      "content": "examples/mindmap.json",
+      "svg": "out/mindmap.svg",
+      "html": "out/mindmap.html",
+      "bytes": 15450,
+      "size_kb": 15.1,
+      "elements": 156,
+      "animations": 26,
+      "texts": 50,
+      "text_chars": 239,
+      "cards": 6,
+      "expected_cards": 6,
+      "clickables": 6,
+      "body_345": 12.42,
+      "html_bytes": 33032,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "steps",
+      "template_title": "五步流程",
+      "content": "examples/steps.json",
+      "svg": "out/steps.svg",
+      "html": "out/steps.html",
+      "bytes": 12494,
+      "size_kb": 12.2,
+      "elements": 129,
+      "animations": 23,
+      "texts": 50,
+      "text_chars": 301,
+      "cards": 5,
+      "expected_cards": 5,
+      "clickables": 5,
+      "body_345": 12.42,
+      "html_bytes": 27114,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "timeline",
+      "template_title": "时间线",
+      "content": "examples/timeline.json",
+      "svg": "out/timeline.svg",
+      "html": "out/timeline.html",
+      "bytes": 15295,
+      "size_kb": 14.9,
+      "elements": 156,
+      "animations": 27,
+      "texts": 59,
+      "text_chars": 349,
+      "cards": 6,
+      "expected_cards": 6,
+      "clickables": 6,
+      "body_345": 12.42,
+      "html_bytes": 32725,
+      "files_ok": true,
+      "check": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      },
+      "check_svg": {
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0,
+        "issues": []
+      }
+    }
+  ],
+  "skipped_examples": [],
+  "summary": {
+    "templates": 7,
+    "passed": 7,
+    "failed": 0,
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 125766,
+    "elements": 1320,
+    "animations": 134,
+    "skipped_examples": 0
+  }
+}

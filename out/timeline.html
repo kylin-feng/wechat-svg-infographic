@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>timeline · 750/430 预览</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #E8E1D4; color: #20241F;
+         font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .stage { display: flex; gap: 28px; align-items: flex-start; justify-content: center;
+           padding: 24px; }
+  .col { flex: 0 0 auto; min-width: 0; max-width: 100%; }
+  .cap { font-size: 13px; line-height: 1.6; color: #6B6458; margin: 0 0 8px 4px;
+         letter-spacing: .5px; }
+  .full-scroll { width: 750px; overflow-x: auto; background: #FFFFFF;
+                 border-radius: 18px; box-shadow: 0 18px 50px rgba(45,36,22,.16); }
+  .full-scroll svg { display: block; border-radius: 18px; overflow: hidden; }
+  .phone { width: 430px; background: #FFFFFF; border-radius: 30px; padding: 12px;
+           box-shadow: 0 18px 50px rgba(45,36,22,.22); }
+  .phone svg { display: block; border-radius: 20px; overflow: hidden; }
+  .summary { margin: 28px auto 40px; max-width: 1210px; background: #FFFDF7;
+             border: 1px solid #DDD3C0; border-radius: 14px; padding: 14px 18px;
+             font-size: 13px; line-height: 1.7; color: #5F5A50; }
+  .summary code { font-family: ui-monospace, Menlo, Consolas, monospace;
+                  font-size: 12px; color: #20241F; }
+  @media (max-width: 1250px) {
+    .stage { flex-direction: column; align-items: center; }
+    .col { max-width: 100%; overflow-x: auto; }
+    .phone { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <section class="col">
+    <p class="cap">750 设计宽 · 原尺寸 · 可横向滚动</p>
+    <div class="full-scroll"><svg xmlns="http://www.w3.org/2000/svg" width="750" height="1280" viewBox="0 0 750 1280" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>从预训练到上线的 6 个阶段</title>
+<rect x="0" y="0" width="750" height="1280" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1250" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1250" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">LLM LIFECYCLE / 06</text>
+<text x="36" y="124" font-size="40" fill="#20241F" font-weight="700">从预训练到上线的 6 个阶段</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">点节点看说明 · 24 秒走一轮</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">06</text>
+<line x1="80" y1="190" x2="80" y2="1041" stroke="#EEE7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M80 190 L80 1041" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round" stroke-dasharray="851" stroke-dashoffset="851"><animate attributeName="stroke-dashoffset" values="851;0" keyTimes="0;1" dur="24s" repeatCount="indefinite"/></path>
+<g transform="translate(80 190)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 851" keyTimes="0.00000;1.00000" dur="24s" repeatCount="indefinite"/><circle cx="0" cy="0" r="7" fill="#C8553D" stroke="#FFF9EE" stroke-width="2"/></g></g>
+<circle cx="80" cy="271" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="1;0.18;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="271" r="15" fill="#C8553D"/>
+<text x="80" y="278.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">01</text>
+<circle cx="80" cy="425" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;1;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="425" r="15" fill="#C8553D"/>
+<text x="80" y="432.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">02</text>
+<circle cx="80" cy="579" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;1;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="579" r="15" fill="#C8553D"/>
+<text x="80" y="586.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">03</text>
+<circle cx="80" cy="733" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;1;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="733" r="15" fill="#C8553D"/>
+<text x="80" y="740.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">04</text>
+<circle cx="80" cy="887" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;1;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="887" r="15" fill="#C8553D"/>
+<text x="80" y="894.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">05</text>
+<circle cx="80" cy="1041" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;0.18;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1041" r="15" fill="#C8553D"/>
+<text x="80" y="1048.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">06</text>
+<rect x="120" y="196" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="236" font-size="20" fill="#B84C33" font-weight="600">01 / 预训练</text>
+<text x="142" y="270" font-size="30" fill="#20241F" font-weight="700">预训练</text>
+<text x="142" y="304" font-size="27" fill="#5F5A50">海量文本预测下个词，</text>
+<text x="142" y="332" font-size="27" fill="#5F5A50">得到基础模型</text>
+<rect x="121" y="251" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="1;0.18;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 196)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">最贵一步；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">算力与数据定上限</text>
+</g>
+</g>
+<rect x="120" y="350" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="390" font-size="20" fill="#B84C33" font-weight="600">02 / SFT</text>
+<text x="142" y="424" font-size="30" fill="#20241F" font-weight="700">SFT 微调</text>
+<text x="142" y="458" font-size="27" fill="#5F5A50">用指令和答案样本，</text>
+<text x="142" y="486" font-size="27" fill="#5F5A50">教模型按格式回答</text>
+<rect x="121" y="405" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;1;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 350)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">先学会听懂指令；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">再对齐回答格式</text>
+</g>
+</g>
+<rect x="120" y="504" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="544" font-size="20" fill="#B84C33" font-weight="600">03 / 奖励模型</text>
+<text x="142" y="578" font-size="30" fill="#20241F" font-weight="700">奖励模型</text>
+<text x="142" y="612" font-size="27" fill="#5F5A50">只服务 RLHF，</text>
+<text x="142" y="640" font-size="27" fill="#5F5A50">把偏好变成信号</text>
+<rect x="121" y="559" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;1;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 504)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">把偏好变成分数；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">给优化提供方向</text>
+</g>
+</g>
+<rect x="120" y="658" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="698" font-size="20" fill="#B84C33" font-weight="600">04 / 对齐</text>
+<text x="142" y="732" font-size="30" fill="#20241F" font-weight="700">RLHF / DPO</text>
+<text x="142" y="766" font-size="27" fill="#5F5A50">RLHF 用奖励信号，</text>
+<text x="142" y="794" font-size="27" fill="#5F5A50">DPO 直接比偏好</text>
+<rect x="121" y="713" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;1;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 658)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">DPO 跳过奖励模型；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">直接优化偏好</text>
+</g>
+</g>
+<rect x="120" y="812" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="852" font-size="20" fill="#B84C33" font-weight="600">05 / 评估</text>
+<text x="142" y="886" font-size="30" fill="#20241F" font-weight="700">评估</text>
+<text x="142" y="920" font-size="27" fill="#5F5A50">基准测试加人工抽检，</text>
+<text x="142" y="948" font-size="27" fill="#5F5A50">守住能力与安全边界</text>
+<rect x="121" y="867" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;1;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 812)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">能力与安全并查；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">不达标就回炉</text>
+</g>
+</g>
+<rect x="120" y="966" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="1006" font-size="20" fill="#B84C33" font-weight="600">06 / 上线</text>
+<text x="142" y="1040" font-size="30" fill="#20241F" font-weight="700">上线</text>
+<text x="142" y="1074" font-size="27" fill="#5F5A50">部署推理服务，</text>
+<text x="142" y="1102" font-size="27" fill="#5F5A50">监控质量与成本</text>
+<rect x="121" y="1021" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;0.18;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 966)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">服务化交付；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">持续看质量与成本</text>
+</g>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 154;0 154;0 308;0 308;0 462;0 462;0 616;0 616;0 770;0 770;0 770" keyTimes="0.00000;0.13667;0.16667;0.30333;0.33333;0.47000;0.50000;0.63667;0.66667;0.80333;0.83333;0.97000;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="114" y="190" width="606" height="162" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="114" y="190" width="606" height="162" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<line x1="36" y1="1132" x2="714" y2="1132" stroke="#E7DFCF" stroke-width="1"/>
+<text x="36" y="1154" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="2">讲稿</text>
+<text x="36" y="1176" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="1;0.72;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>先有基础模型</text>
+<text x="387" y="1176" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;1;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>SFT 对齐格式</text>
+<text x="36" y="1198" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>奖励模型学偏好</text>
+<text x="387" y="1198" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;1;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>两条对齐路线</text>
+<text x="36" y="1220" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;1;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>评估卡门槛</text>
+<text x="387" y="1220" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;0.72;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>最后才是上线</text>
+<line x1="36" y1="1250" x2="714" y2="1250" stroke="#EEE7D9" stroke-width="1"/>
+</svg></div>
+  </section>
+  <section class="col">
+    <p class="cap">430 手机宽 · width:100% 自动缩放</p>
+    <div class="phone"><svg xmlns="http://www.w3.org/2000/svg" width="750" height="1280" viewBox="0 0 750 1280" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>从预训练到上线的 6 个阶段</title>
+<rect x="0" y="0" width="750" height="1280" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1250" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1250" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">LLM LIFECYCLE / 06</text>
+<text x="36" y="124" font-size="40" fill="#20241F" font-weight="700">从预训练到上线的 6 个阶段</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">点节点看说明 · 24 秒走一轮</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">06</text>
+<line x1="80" y1="190" x2="80" y2="1041" stroke="#EEE7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M80 190 L80 1041" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round" stroke-dasharray="851" stroke-dashoffset="851"><animate attributeName="stroke-dashoffset" values="851;0" keyTimes="0;1" dur="24s" repeatCount="indefinite"/></path>
+<g transform="translate(80 190)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 851" keyTimes="0.00000;1.00000" dur="24s" repeatCount="indefinite"/><circle cx="0" cy="0" r="7" fill="#C8553D" stroke="#FFF9EE" stroke-width="2"/></g></g>
+<circle cx="80" cy="271" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="1;0.18;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="271" r="15" fill="#C8553D"/>
+<text x="80" y="278.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">01</text>
+<circle cx="80" cy="425" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;1;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="425" r="15" fill="#C8553D"/>
+<text x="80" y="432.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">02</text>
+<circle cx="80" cy="579" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;1;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="579" r="15" fill="#C8553D"/>
+<text x="80" y="586.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">03</text>
+<circle cx="80" cy="733" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;1;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="733" r="15" fill="#C8553D"/>
+<text x="80" y="740.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">04</text>
+<circle cx="80" cy="887" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;1;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="887" r="15" fill="#C8553D"/>
+<text x="80" y="894.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">05</text>
+<circle cx="80" cy="1041" r="24" fill="none" stroke="#C8553D" stroke-width="4" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;0.18;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1041" r="15" fill="#C8553D"/>
+<text x="80" y="1048.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">06</text>
+<rect x="120" y="196" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="236" font-size="20" fill="#B84C33" font-weight="600">01 / 预训练</text>
+<text x="142" y="270" font-size="30" fill="#20241F" font-weight="700">预训练</text>
+<text x="142" y="304" font-size="27" fill="#5F5A50">海量文本预测下个词，</text>
+<text x="142" y="332" font-size="27" fill="#5F5A50">得到基础模型</text>
+<rect x="121" y="251" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="1;0.18;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 196)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">最贵一步；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">算力与数据定上限</text>
+</g>
+</g>
+<rect x="120" y="350" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="390" font-size="20" fill="#B84C33" font-weight="600">02 / SFT</text>
+<text x="142" y="424" font-size="30" fill="#20241F" font-weight="700">SFT 微调</text>
+<text x="142" y="458" font-size="27" fill="#5F5A50">用指令和答案样本，</text>
+<text x="142" y="486" font-size="27" fill="#5F5A50">教模型按格式回答</text>
+<rect x="121" y="405" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;1;0.18;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 350)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">先学会听懂指令；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">再对齐回答格式</text>
+</g>
+</g>
+<rect x="120" y="504" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="544" font-size="20" fill="#B84C33" font-weight="600">03 / 奖励模型</text>
+<text x="142" y="578" font-size="30" fill="#20241F" font-weight="700">奖励模型</text>
+<text x="142" y="612" font-size="27" fill="#5F5A50">只服务 RLHF，</text>
+<text x="142" y="640" font-size="27" fill="#5F5A50">把偏好变成信号</text>
+<rect x="121" y="559" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;1;0.18;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 504)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">把偏好变成分数；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">给优化提供方向</text>
+</g>
+</g>
+<rect x="120" y="658" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="698" font-size="20" fill="#B84C33" font-weight="600">04 / 对齐</text>
+<text x="142" y="732" font-size="30" fill="#20241F" font-weight="700">RLHF / DPO</text>
+<text x="142" y="766" font-size="27" fill="#5F5A50">RLHF 用奖励信号，</text>
+<text x="142" y="794" font-size="27" fill="#5F5A50">DPO 直接比偏好</text>
+<rect x="121" y="713" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;1;0.18;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 658)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">DPO 跳过奖励模型；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">直接优化偏好</text>
+</g>
+</g>
+<rect x="120" y="812" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="852" font-size="20" fill="#B84C33" font-weight="600">05 / 评估</text>
+<text x="142" y="886" font-size="30" fill="#20241F" font-weight="700">评估</text>
+<text x="142" y="920" font-size="27" fill="#5F5A50">基准测试加人工抽检，</text>
+<text x="142" y="948" font-size="27" fill="#5F5A50">守住能力与安全边界</text>
+<rect x="121" y="867" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;1;0.18" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 812)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">能力与安全并查；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">不达标就回炉</text>
+</g>
+</g>
+<rect x="120" y="966" width="594" height="150" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="142" y="1006" font-size="20" fill="#B84C33" font-weight="600">06 / 上线</text>
+<text x="142" y="1040" font-size="30" fill="#20241F" font-weight="700">上线</text>
+<text x="142" y="1074" font-size="27" fill="#5F5A50">部署推理服务，</text>
+<text x="142" y="1102" font-size="27" fill="#5F5A50">监控质量与成本</text>
+<rect x="121" y="1021" width="4" height="40" fill="#C8553D" rx="2" opacity="0.18"><animate attributeName="opacity" values="0.18;0.18;0.18;0.18;0.18;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<g transform="translate(120 966)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="594" height="150" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="42" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">说明</text>
+<line x1="22" y1="56" x2="76" y2="56" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/>
+<text x="22" y="88" font-size="27" fill="#FFF9EE">服务化交付；</text>
+<text x="22" y="118" font-size="27" fill="#FFF9EE">持续看质量与成本</text>
+</g>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 154;0 154;0 308;0 308;0 462;0 462;0 616;0 616;0 770;0 770;0 770" keyTimes="0.00000;0.13667;0.16667;0.30333;0.33333;0.47000;0.50000;0.63667;0.66667;0.80333;0.83333;0.97000;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="114" y="190" width="606" height="162" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="114" y="190" width="606" height="162" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<line x1="36" y1="1132" x2="714" y2="1132" stroke="#E7DFCF" stroke-width="1"/>
+<text x="36" y="1154" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="2">讲稿</text>
+<text x="36" y="1176" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="1;0.72;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>先有基础模型</text>
+<text x="387" y="1176" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;1;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>SFT 对齐格式</text>
+<text x="36" y="1198" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>奖励模型学偏好</text>
+<text x="387" y="1198" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;1;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>两条对齐路线</text>
+<text x="36" y="1220" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;1;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>评估卡门槛</text>
+<text x="387" y="1220" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;0.72;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>最后才是上线</text>
+<line x1="36" y1="1250" x2="714" y2="1250" stroke="#EEE7D9" stroke-width="1"/>
+</svg></div>
+  </section>
+</div>
+<div class="summary">
+  <strong>timeline</strong> · 750×1280 · <code>timeline: 14.9 KB | elements 156 | anims 27 | cards 6/6 | click 6 | body@345 12.4px | PASS</code>
+</div>
+</body>
+</html>

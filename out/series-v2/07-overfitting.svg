@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1100" viewBox="0 0 750 1100" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>过拟合 vs 正则化</title>
+<rect x="0" y="0" width="750" height="1100" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1070" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1070" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">OVERFIT VS REG / 04</text>
+<text x="36" y="124" font-size="44" fill="#20241F" font-weight="700">过拟合 vs 正则化</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">无正则与加 L2 的 4 组对照</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">04</text>
+<rect x="36" y="174" width="126" height="44" rx="8" fill="#C0492F"/>
+<text x="99" y="206.8" font-size="30" fill="#FFFFFF" font-weight="600" text-anchor="middle">过拟合</text>
+<text x="176" y="204" font-size="22" fill="#5F5A50" font-weight="600">无正则项</text>
+<rect x="414" y="174" width="126" height="44" rx="8" fill="#1F7A5A"/>
+<text x="477" y="206.8" font-size="30" fill="#FFFFFF" font-weight="600" text-anchor="middle">正则化</text>
+<text x="554" y="204" font-size="22" fill="#5F5A50" font-weight="600">加 L2 项</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 148;0 148;0 296;0 296;0 444;0 444;0 444" keyTimes="0.00000;0.20500;0.25000;0.45500;0.50000;0.70500;0.75000;0.95500;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="30" y="220" width="690" height="144" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="220" width="690" height="144" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="226" width="678" height="132" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="52" y="258" font-size="20" fill="#20241F" font-weight="700">训练误差</text>
+<text x="698" y="258" font-size="20" fill="#B84C33" font-weight="600" text-anchor="end">↑1.6pt</text>
+<text x="52" y="304" font-size="27" fill="#20241F" font-weight="700">1.2%</text>
+<text x="416" y="304" font-size="27" fill="#20241F" font-weight="700">2.8%</text>
+<rect x="52" y="320" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="52" y="320" width="28.8" height="8" fill="#C0492F" rx="4"/>
+<rect x="416" y="320" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="416" y="320" width="67.2" height="8" fill="#1F7A5A" rx="4"/>
+<g><animate attributeName="opacity" values="1;0.35;0.35;0.35" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><line x1="336" y1="290" x2="404" y2="290" stroke="#C8553D" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M404 290 L394 295 L394 285 Z" fill="#C8553D"/></g>
+<rect x="36" y="374" width="678" height="132" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="52" y="406" font-size="20" fill="#20241F" font-weight="700">验证误差</text>
+<text x="698" y="406" font-size="20" fill="#B84C33" font-weight="600" text-anchor="end">↓4.5pt</text>
+<text x="52" y="452" font-size="27" fill="#20241F" font-weight="700">11.4%</text>
+<text x="416" y="452" font-size="27" fill="#20241F" font-weight="700">6.9%</text>
+<rect x="52" y="468" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="52" y="468" width="228" height="8" fill="#C0492F" rx="4"/>
+<rect x="416" y="468" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="416" y="468" width="139.2" height="8" fill="#1F7A5A" rx="4"/>
+<g><animate attributeName="opacity" values="0.35;1;0.35;0.35" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><line x1="336" y1="438" x2="404" y2="438" stroke="#C8553D" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M404 438 L394 443 L394 433 Z" fill="#C8553D"/></g>
+<rect x="36" y="522" width="678" height="132" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="52" y="554" font-size="20" fill="#20241F" font-weight="700">参数范数</text>
+<text x="698" y="554" font-size="20" fill="#B84C33" font-weight="600" text-anchor="end">↓81%</text>
+<text x="52" y="600" font-size="27" fill="#20241F" font-weight="700">128</text>
+<text x="416" y="600" font-size="27" fill="#20241F" font-weight="700">24</text>
+<rect x="52" y="616" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="52" y="616" width="220.8" height="8" fill="#C0492F" rx="4"/>
+<rect x="416" y="616" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="416" y="616" width="40.8" height="8" fill="#1F7A5A" rx="4"/>
+<g><animate attributeName="opacity" values="0.35;0.35;1;0.35" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><line x1="336" y1="586" x2="404" y2="586" stroke="#C8553D" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M404 586 L394 591 L394 581 Z" fill="#C8553D"/></g>
+<rect x="36" y="670" width="678" height="132" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<text x="52" y="702" font-size="20" fill="#20241F" font-weight="700">数据与正则</text>
+<text x="698" y="702" font-size="20" fill="#B84C33" font-weight="600" text-anchor="end">λ = 0.01</text>
+<text x="52" y="748" font-size="27" fill="#20241F" font-weight="700">背下噪声</text>
+<text x="416" y="748" font-size="27" fill="#20241F" font-weight="700">只学规律</text>
+<rect x="52" y="764" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="52" y="764" width="204" height="8" fill="#C0492F" rx="4"/>
+<rect x="416" y="764" width="240" height="8" fill="#EEE7D9" rx="4"/>
+<rect x="416" y="764" width="96" height="8" fill="#1F7A5A" rx="4"/>
+<g><animate attributeName="opacity" values="0.35;0.35;0.35;1" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><line x1="336" y1="734" x2="404" y2="734" stroke="#C8553D" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M404 734 L394 739 L394 729 Z" fill="#C8553D"/></g>
+<rect x="136" y="266" width="156" height="46" fill="#F9F7F1" rx="7" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="142" y1="308" x2="286" y2="308" stroke="#E7DFCF" stroke-width="1.2"/>
+<line x1="142" y1="270" x2="142" y2="308" stroke="#E7DFCF" stroke-width="1.2"/>
+<path d="M142 274.56 C146.32 275.8267 158.8 279.6267 167.92 282.16 C177.04 284.6933 186.64 287.5433 196.72 289.76 C206.8 291.9767 218.32 293.8767 228.4 295.46 C238.48 297.0433 247.6 298.2467 257.2 299.26 C266.8 300.2733 281.2 301.16 286 301.54" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.44"/>
+<path d="M142 273.8 C146.32 275.13 158.8 279.2467 167.92 281.78 C177.04 284.3133 186.64 286.91 196.72 289 C206.8 291.09 218.32 292.9267 228.4 294.32 C238.48 295.7133 247.6 296.6 257.2 297.36 C266.8 298.12 281.2 298.6267 286 298.88" fill="none" stroke="#C0492F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+<path d="M142 274.56 C146.32 275.8267 158.8 279.6267 167.92 282.16 C177.04 284.6933 186.64 287.5433 196.72 289.76 C206.8 291.9767 218.32 293.8767 228.4 295.46 C238.48 297.0433 247.6 298.2467 257.2 299.26 C266.8 300.2733 281.2 301.16 286 301.54" fill="none" stroke="#4A5568" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="158.9397" stroke-dashoffset="160.9397"><animate attributeName="stroke-dashoffset" values="160.9397;160.9397;0;0" keyTimes="0.00000;0.02083;0.17083;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M142 273.8 C146.32 275.13 158.8 279.2467 167.92 281.78 C177.04 284.3133 186.64 286.91 196.72 289 C206.8 291.09 218.32 292.9267 228.4 294.32 C238.48 295.7133 247.6 296.6 257.2 297.36 C266.8 298.12 281.2 298.6267 286 298.88" fill="none" stroke="#C0492F" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="158.754" stroke-dashoffset="160.754"><animate attributeName="stroke-dashoffset" values="160.754;160.754;0;0" keyTimes="0.00000;0.02917;0.19167;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="486" y="266" width="156" height="46" fill="#F9F7F1" rx="7" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="492" y1="308" x2="636" y2="308" stroke="#E7DFCF" stroke-width="1.2"/>
+<line x1="492" y1="270" x2="492" y2="308" stroke="#E7DFCF" stroke-width="1.2"/>
+<path d="M492 274.56 C496.32 275.8267 508.8 279.6267 517.92 282.16 C527.04 284.6933 536.64 287.5433 546.72 289.76 C556.8 291.9767 568.32 293.8767 578.4 295.46 C588.48 297.0433 597.6 298.2467 607.2 299.26 C616.8 300.2733 631.2 301.16 636 301.54" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.44"/>
+<path d="M492 273.8 C496.32 275.0667 508.8 278.8667 517.92 281.4 C527.04 283.9333 536.64 286.7833 546.72 289 C556.8 291.2167 568.32 293.2433 578.4 294.7 C588.48 296.1567 597.6 296.9167 607.2 297.74 C616.8 298.5633 631.2 299.3233 636 299.64" fill="none" stroke="#1F7A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+<path d="M492 274.56 C496.32 275.8267 508.8 279.6267 517.92 282.16 C527.04 284.6933 536.64 287.5433 546.72 289.76 C556.8 291.9767 568.32 293.8767 578.4 295.46 C588.48 297.0433 597.6 298.2467 607.2 299.26 C616.8 300.2733 631.2 301.16 636 301.54" fill="none" stroke="#4A5568" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="158.9397" stroke-dashoffset="160.9397"><animate attributeName="stroke-dashoffset" values="160.9397;160.9397;0;0" keyTimes="0.00000;0.02083;0.17083;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M492 273.8 C496.32 275.0667 508.8 278.8667 517.92 281.4 C527.04 283.9333 536.64 286.7833 546.72 289 C556.8 291.2167 568.32 293.2433 578.4 294.7 C588.48 296.1567 597.6 296.9167 607.2 297.74 C616.8 298.5633 631.2 299.3233 636 299.64" fill="none" stroke="#1F7A5A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="158.8252" stroke-dashoffset="160.8252"><animate attributeName="stroke-dashoffset" values="160.8252;160.8252;0;0" keyTimes="0.00000;0.02917;0.19167;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="136" y="414" width="156" height="46" fill="#F9F7F1" rx="7" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="142" y1="456" x2="286" y2="456" stroke="#E7DFCF" stroke-width="1.2"/>
+<line x1="142" y1="418" x2="142" y2="456" stroke="#E7DFCF" stroke-width="1.2"/>
+<path d="M142 424.84 C146.32 426.4867 158.8 431.9333 167.92 434.72 C177.04 437.5067 186.64 439.5967 196.72 441.56 C206.8 443.5233 218.32 445.17 228.4 446.5 C238.48 447.83 247.6 448.7167 257.2 449.54 C266.8 450.3633 281.2 451.1233 286 451.44" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.44"/>
+<path d="M142 424.08 C146.32 425.79 158.8 431.5533 167.92 434.34 C177.04 437.1267 187.12 439.1533 196.72 440.8 C206.32 442.4467 217.36 443.9667 225.52 444.22 C233.68 444.4733 238.96 443.7133 245.68 442.32 C252.4 440.9267 259.12 438.2667 265.84 435.86 C272.56 433.4533 282.64 429.21 286 427.88" fill="none" stroke="#C0492F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+<path d="M142 424.84 C146.32 426.4867 158.8 431.9333 167.92 434.72 C177.04 437.5067 186.64 439.5967 196.72 441.56 C206.8 443.5233 218.32 445.17 228.4 446.5 C238.48 447.83 247.6 448.7167 257.2 449.54 C266.8 450.3633 281.2 451.1233 286 451.44" fill="none" stroke="#4A5568" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="159.2561" stroke-dashoffset="161.2561"><animate attributeName="stroke-dashoffset" values="161.2561;161.2561;0;0" keyTimes="0.00000;0.26250;0.38750;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M142 424.08 C146.32 425.79 158.8 431.5533 167.92 434.34 C177.04 437.1267 187.12 439.1533 196.72 440.8 C206.32 442.4467 217.36 443.9667 225.52 444.22 C233.68 444.4733 238.96 443.7133 245.68 442.32 C252.4 440.9267 259.12 438.2667 265.84 435.86 C272.56 433.4533 282.64 429.21 286 427.88" fill="none" stroke="#C0492F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="161.6244" stroke-dashoffset="163.6244"><animate attributeName="stroke-dashoffset" values="163.6244;163.6244;0;0" keyTimes="0.00000;0.26667;0.40833;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<g transform="translate(225.52 444.22)" opacity="0"><animate attributeName="opacity" values="0;0;0.8;0.3;0;0" keyTimes="0.000000;0.337500;0.352083;0.383333;0.408333;1.000000" dur="24s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="scale" values="1;1;1.8;2.7;1;1" keyTimes="0.000000;0.337500;0.354167;0.408333;0.416667;1.000000" dur="24s" repeatCount="indefinite"/><circle cx="0" cy="0" r="5" fill="none" stroke="#C0492F" stroke-width="2"/></g></g>
+<rect x="486" y="414" width="156" height="46" fill="#F9F7F1" rx="7" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="492" y1="456" x2="636" y2="456" stroke="#E7DFCF" stroke-width="1.2"/>
+<line x1="492" y1="418" x2="492" y2="456" stroke="#E7DFCF" stroke-width="1.2"/>
+<path d="M492 424.08 C496.32 425.79 508.8 431.5533 517.92 434.34 C527.04 437.1267 537.12 439.1533 546.72 440.8 C556.32 442.4467 567.36 443.9667 575.52 444.22 C583.68 444.4733 588.96 443.7133 595.68 442.32 C602.4 440.9267 609.12 438.2667 615.84 435.86 C622.56 433.4533 632.64 429.21 636 427.88" fill="none" stroke="#E5B3A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" opacity="0.5"/>
+<path d="M492 424.84 C496.32 426.4867 508.8 431.9333 517.92 434.72 C527.04 437.5067 536.64 439.5967 546.72 441.56 C556.8 443.5233 568.32 445.17 578.4 446.5 C588.48 447.83 597.6 448.7167 607.2 449.54 C616.8 450.3633 631.2 451.1233 636 451.44" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.44"/>
+<path d="M492 424.08 C496.32 425.79 508.8 431.49 517.92 434.34 C527.04 437.19 536.64 439.28 546.72 441.18 C556.8 443.08 568.32 444.5367 578.4 445.74 C588.48 446.9433 597.6 447.7667 607.2 448.4 C616.8 449.0333 631.2 449.35 636 449.54" fill="none" stroke="#1F7A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+<path d="M492 424.84 C496.32 426.4867 508.8 431.9333 517.92 434.72 C527.04 437.5067 536.64 439.5967 546.72 441.56 C556.8 443.5233 568.32 445.17 578.4 446.5 C588.48 447.83 597.6 448.7167 607.2 449.54 C616.8 450.3633 631.2 451.1233 636 451.44" fill="none" stroke="#4A5568" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="159.2561" stroke-dashoffset="161.2561"><animate attributeName="stroke-dashoffset" values="161.2561;161.2561;0;0" keyTimes="0.00000;0.26250;0.36667;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="572.64" y="418" width="63.36" height="22.04" fill="#EAC1B8" rx="4" opacity="0"><animate attributeName="opacity" values="0;0;0.62;0.62" keyTimes="0.000000;0.358333;0.383333;1.000000" dur="24s" repeatCount="indefinite"/></rect>
+<path d="M492 424.08 C496.32 425.79 508.8 431.49 517.92 434.34 C527.04 437.19 536.64 439.28 546.72 441.18 C556.8 443.08 568.32 444.5367 578.4 445.74 C588.48 446.9433 597.6 447.7667 607.2 448.4 C616.8 449.0333 631.2 449.35 636 449.54" fill="none" stroke="#1F7A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="159.2675" stroke-dashoffset="161.2675"><animate attributeName="stroke-dashoffset" values="161.2675;161.2675;0;0" keyTimes="0.00000;0.37083;0.44583;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.000000;0.366667;0.391667;1.000000" dur="24s" repeatCount="indefinite"/><line x1="621.6" y1="426.36" x2="621.6" y2="452.2" stroke="#1F7A5A" stroke-width="2" stroke-linecap="round"/>
+<path d="M621.6 452.2 L618.6 446.2 L624.6 446.2 Z" fill="#1F7A5A"/></g>
+<rect x="36" y="830" width="678" height="150" rx="18" fill="#20241F" stroke="#20241F" stroke-width="1.5"/>
+<text x="76" y="870" font-size="20" fill="#FFF9EE" font-weight="700" letter-spacing="2">一句话结论</text>
+<text x="76" y="910" font-size="27" fill="#FFF9EE">正则化不是让模型变差，</text>
+<text x="76" y="940" font-size="27" fill="#FFF9EE">是让它别背答案</text>
+<path d="M76 958 L196 958" fill="none" stroke="#C8553D" stroke-width="4" stroke-dasharray="120" stroke-dashoffset="120"><animate attributeName="stroke-dashoffset" values="120;120;0;0" keyTimes="0.00000;0.95833;0.99167;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<g transform="translate(36 226)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="24" y="30" font-size="18" fill="#FFF9EE" font-weight="700">结论 · 训练误差</text>
+<text x="654" y="30" font-size="18" fill="#FFF9EE" font-weight="600" text-anchor="end">1.2% → 2.8%</text>
+<text x="24" y="68" font-size="27" fill="#FFF9EE">训练误差略升是代价；</text>
+<text x="24" y="98" font-size="27" fill="#FFF9EE">换来验证集上的泛化</text>
+</g>
+</g>
+<g transform="translate(36 374)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="24" y="30" font-size="18" fill="#FFF9EE" font-weight="700">结论 · 验证误差</text>
+<text x="654" y="30" font-size="18" fill="#FFF9EE" font-weight="600" text-anchor="end">11.4% → 6.9%</text>
+<text x="24" y="68" font-size="27" fill="#FFF9EE">验证误差才是目标；</text>
+<text x="24" y="98" font-size="27" fill="#FFF9EE">过拟合时它先抬头</text>
+</g>
+</g>
+<g transform="translate(36 522)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="24" y="30" font-size="18" fill="#FFF9EE" font-weight="700">结论 · 参数范数</text>
+<text x="654" y="30" font-size="18" fill="#FFF9EE" font-weight="600" text-anchor="end">128 → 24</text>
+<text x="24" y="68" font-size="27" fill="#FFF9EE">范数越大越容易背噪声；</text>
+<text x="24" y="98" font-size="27" fill="#FFF9EE">正则把权重压小</text>
+</g>
+</g>
+<g transform="translate(36 670)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="678" height="132" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="24" y="30" font-size="18" fill="#FFF9EE" font-weight="700">结论 · 数据与正则</text>
+<text x="654" y="30" font-size="18" fill="#FFF9EE" font-weight="600" text-anchor="end">背下噪声 → 只学规律</text>
+<text x="24" y="68" font-size="27" fill="#FFF9EE">同一份数据，两种约束；</text>
+<text x="24" y="98" font-size="27" fill="#FFF9EE">正则化先减自由度</text>
+</g>
+</g>
+<line x1="36" y1="1012" x2="714" y2="1012" stroke="#E7DFCF" stroke-width="1"/>
+<circle cx="36" cy="1028" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="1;0.22;0.22;0.22" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="58" cy="1028" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;1;0.22;0.22" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1028" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;1;0.22" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="102" cy="1028" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;1" keyTimes="0.00000;0.25000;0.50000;0.75000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<text x="714" y="1032" font-size="20" fill="#5F5A50" font-weight="500" text-anchor="end">点任意一行看结论 · 示例数据</text>
+</svg>

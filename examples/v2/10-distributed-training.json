@@ -1,0 +1,80 @@
+{
+  "kicker": "DISTRIBUTED / 08",
+  "title": "分布式训练的 8 种方法",
+  "subtitle": "切数据、切模型、切状态 · 比例示意",
+  "sample_data": true,
+  "cards": [
+    {
+      "no": "01",
+      "title": "数据并行",
+      "en": "Data Parallel",
+      "tag": "切数据",
+      "visual": "page_bars",
+      "visual_data": {"kind": "data"},
+      "takeaway": ["每卡一份完整模型，", "数据切成小份"]
+    },
+    {
+      "no": "02",
+      "title": "张量并行",
+      "en": "Tensor Parallel",
+      "tag": "切矩阵",
+      "visual": "page_bars",
+      "visual_data": {"kind": "tensor"},
+      "takeaway": ["一层矩阵横着切，", "几卡合算一层"]
+    },
+    {
+      "no": "03",
+      "title": "流水并行",
+      "en": "Pipeline Parallel",
+      "tag": "切层段",
+      "visual": "swimlane",
+      "visual_data": {"kind": "pipeline"},
+      "takeaway": ["模型按层切几段，", "各卡接力像流水"]
+    },
+    {
+      "no": "04",
+      "title": "序列并行",
+      "en": "Sequence Parallel",
+      "tag": "切序列",
+      "visual": "swimlane",
+      "visual_data": {"kind": "seq"},
+      "takeaway": ["沿序列维切段，", "各卡算一段"]
+    },
+    {
+      "no": "05",
+      "title": "ZeRO",
+      "en": "Zero Redundancy",
+      "tag": "切状态",
+      "visual": "page_bars",
+      "visual_data": {"kind": "zero"},
+      "takeaway": ["优化器状态和梯度，", "切开显存降（示例）"]
+    },
+    {
+      "no": "06",
+      "title": "FSDP",
+      "en": "Fully Sharded DP",
+      "tag": "切参数",
+      "visual": "page_bars",
+      "visual_data": {"kind": "fsdp"},
+      "takeaway": ["参数分片存各卡，", "用时再聚合"]
+    },
+    {
+      "no": "07",
+      "title": "梯度累积",
+      "en": "Grad Accumulation",
+      "tag": "省显存",
+      "visual": "swimlane",
+      "visual_data": {"kind": "gradacc"},
+      "takeaway": ["多个小批攒起来，", "小显存模拟大 batch"]
+    },
+    {
+      "no": "08",
+      "title": "通信重叠",
+      "en": "Comm Overlap",
+      "tag": "藏通信",
+      "visual": "swimlane",
+      "visual_data": {"kind": "comm"},
+      "takeaway": ["算的时候顺便传，", "不用干等"]
+    }
+  ]
+}

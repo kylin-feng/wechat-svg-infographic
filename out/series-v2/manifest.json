@@ -1,0 +1,126 @@
+{
+  "series": "AI 模型训练 10 张讲解图 · V2",
+  "count": 10,
+  "images": [
+    {
+      "no": "01",
+      "slug": "llm-inference",
+      "title": "LLM 推理加速的 8 个技巧",
+      "template": "grid8",
+      "svg": "out/series-v2/01-llm-inference.svg",
+      "preview": "out/series-v2/01-llm-inference.html",
+      "bytes": 30295,
+      "elements": 323,
+      "animations": 39,
+      "check": "PASS"
+    },
+    {
+      "no": "02",
+      "slug": "post-training",
+      "title": "后训练四方法对比",
+      "template": "compare4",
+      "svg": "out/series-v2/02-post-training.svg",
+      "preview": "out/series-v2/02-post-training.html",
+      "bytes": 40548,
+      "elements": 368,
+      "animations": 21,
+      "check": "PASS"
+    },
+    {
+      "no": "03",
+      "slug": "gradient-descent",
+      "title": "梯度下降的 6 个关键点",
+      "template": "grid6",
+      "svg": "out/series-v2/03-gradient-descent.svg",
+      "preview": "out/series-v2/03-gradient-descent.html",
+      "bytes": 19844,
+      "elements": 226,
+      "animations": 33,
+      "check": "PASS"
+    },
+    {
+      "no": "04",
+      "slug": "training-pipeline",
+      "title": "AI 模型训练的核心结构",
+      "template": "mindmap",
+      "svg": "out/series-v2/04-training-pipeline.svg",
+      "preview": "out/series-v2/04-training-pipeline.html",
+      "bytes": 19711,
+      "elements": 174,
+      "animations": 38,
+      "check": "PASS"
+    },
+    {
+      "no": "05",
+      "slug": "training-loop",
+      "title": "一次训练迭代的 5 个步骤",
+      "template": "steps",
+      "svg": "out/series-v2/05-training-loop.svg",
+      "preview": "out/series-v2/05-training-loop.html",
+      "bytes": 16589,
+      "elements": 174,
+      "animations": 34,
+      "check": "PASS"
+    },
+    {
+      "no": "06",
+      "slug": "llm-training",
+      "title": "LLM 从预训练到部署的 6 个阶段",
+      "template": "timeline",
+      "svg": "out/series-v2/06-llm-training.svg",
+      "preview": "out/series-v2/06-llm-training.html",
+      "bytes": 18525,
+      "elements": 196,
+      "animations": 34,
+      "check": "PASS"
+    },
+    {
+      "no": "07",
+      "slug": "overfitting",
+      "title": "过拟合 vs 正则化",
+      "template": "before_after",
+      "svg": "out/series-v2/07-overfitting.svg",
+      "preview": "out/series-v2/07-overfitting.html",
+      "bytes": 20742,
+      "elements": 172,
+      "animations": 26,
+      "check": "PASS"
+    },
+    {
+      "no": "08",
+      "slug": "transformer",
+      "title": "Transformer 的 8 个部件",
+      "template": "grid8",
+      "svg": "out/series-v2/08-transformer.svg",
+      "preview": "out/series-v2/08-transformer.html",
+      "bytes": 32096,
+      "elements": 373,
+      "animations": 36,
+      "check": "PASS"
+    },
+    {
+      "no": "09",
+      "slug": "attention",
+      "title": "注意力机制的 6 个关键点",
+      "template": "grid6",
+      "svg": "out/series-v2/09-attention.svg",
+      "preview": "out/series-v2/09-attention.html",
+      "bytes": 29486,
+      "elements": 380,
+      "animations": 39,
+      "check": "PASS"
+    },
+    {
+      "no": "10",
+      "slug": "distributed-training",
+      "title": "分布式训练的 8 种方法",
+      "template": "grid8",
+      "svg": "out/series-v2/10-distributed-training.svg",
+      "preview": "out/series-v2/10-distributed-training.html",
+      "bytes": 30865,
+      "elements": 356,
+      "animations": 31,
+      "check": "PASS"
+    }
+  ]
+}

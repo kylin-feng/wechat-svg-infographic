@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>grid8 · 750/430 预览</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #E8E1D4; color: #20241F;
+         font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .stage { display: flex; gap: 28px; align-items: flex-start; justify-content: center;
+           padding: 24px; }
+  .col { flex: 0 0 auto; min-width: 0; max-width: 100%; }
+  .cap { font-size: 13px; line-height: 1.6; color: #6B6458; margin: 0 0 8px 4px;
+         letter-spacing: .5px; }
+  .full-scroll { width: 750px; overflow-x: auto; background: #FFFFFF;
+                 border-radius: 18px; box-shadow: 0 18px 50px rgba(45,36,22,.16); }
+  .full-scroll svg { display: block; border-radius: 18px; overflow: hidden; }
+  .phone { width: 430px; background: #FFFFFF; border-radius: 30px; padding: 12px;
+           box-shadow: 0 18px 50px rgba(45,36,22,.22); }
+  .phone svg { display: block; border-radius: 20px; overflow: hidden; }
+  .summary { margin: 28px auto 40px; max-width: 1210px; background: #FFFDF7;
+             border: 1px solid #DDD3C0; border-radius: 14px; padding: 14px 18px;
+             font-size: 13px; line-height: 1.7; color: #5F5A50; }
+  .summary code { font-family: ui-monospace, Menlo, Consolas, monospace;
+                  font-size: 12px; color: #20241F; }
+  @media (max-width: 1250px) {
+    .stage { flex-direction: column; align-items: center; }
+    .col { max-width: 100%; overflow-x: auto; }
+    .phone { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <section class="col">
+    <p class="cap">750 设计宽 · 原尺寸 · 可横向滚动</p>
+    <div class="full-scroll"><svg xmlns="http://www.w3.org/2000/svg" width="750" height="1450" viewBox="0 0 750 1450" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>大模型推理加速的 8 个技巧</title>
+<rect x="0" y="0" width="750" height="1450" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1420" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1420" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">INFER / 08</text>
+<text x="36" y="124" font-size="40" fill="#20241F" font-weight="700">大模型推理加速的 8 个技巧</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">vLLM 等框架的常见招式</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">08</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;348 0;348 0;0 296;0 296;348 296;348 296;0 592;0 592;348 592;348 592;0 888;0 888;348 888;348 888;348 888" keyTimes="0.00000;0.10250;0.12500;0.22750;0.25000;0.35250;0.37500;0.47750;0.50000;0.60250;0.62500;0.72750;0.75000;0.85250;0.87500;0.97750;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="30" y="194" width="342" height="292" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="194" width="342" height="292" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="200" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">01</text>
+<text x="342" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="60" y="282" font-size="30" fill="#20241F">KV 缓存</text>
+<text x="60" y="306" font-size="20" fill="#6F6555">KV Cache</text>
+<text x="60" y="339.5" font-size="18" fill="#6F6555">不缓存</text>
+<rect x="118" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="137" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="156" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="175" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="194" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="213" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="232" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="251" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="270" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="289" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="308" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="327" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<text x="60" y="381.5" font-size="18" fill="#6F6555">缓存</text>
+<rect x="118" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="137" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="156" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="175" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="194" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="213" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="232" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="251" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="270" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="289" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="308" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="327" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<text x="60" y="426" font-size="27" fill="#20241F">缓存 K/V，</text>
+<text x="60" y="456" font-size="27" fill="#20241F">只算新 token</text>
+<rect x="384" y="200" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">02</text>
+<text x="690" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="408" y="282" font-size="30" fill="#20241F">分页注意力</text>
+<text x="408" y="306" font-size="20" fill="#6F6555">PagedAttention</text>
+<text x="408" y="339.5" font-size="18" fill="#6F6555">连续</text>
+<rect x="466" y="324" width="224" height="18" fill="#6594DC" rx="4"/>
+<text x="408" y="381.5" font-size="18" fill="#6F6555">分块</text>
+<rect x="466" y="366" width="80.625" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="549.625" y="366" width="53.75" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="606.375" y="366" width="26.875" height="18" rx="4" fill="#1F7A5A"/>
+<rect x="636.25" y="366" width="53.75" height="18" rx="4" fill="#EEE7D9"/>
+<text x="408" y="426" font-size="27" fill="#20241F">KV 按块分配，</text>
+<text x="408" y="456" font-size="27" fill="#20241F">像分页</text>
+<rect x="36" y="496" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="512" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="533.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">03</text>
+<text x="342" y="536" font-size="20" fill="#6F6555" text-anchor="end">算子</text>
+<text x="60" y="578" font-size="30" fill="#20241F">分块注意力</text>
+<text x="60" y="602" font-size="20" fill="#6F6555">FlashAttention</text>
+<rect x="60" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="131.5" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="155.3333" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="60" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="635.75" width="20.8333" height="16.75" fill="#C8553D" rx="2"/>
+<rect x="131.5" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="155.3333" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="60" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="131.5" y="655.5" width="20.8333" height="16.75" fill="#C8553D" rx="2"/>
+<rect x="155.3333" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="60" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="131.5" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="155.3333" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<line x1="204" y1="654" x2="226" y2="654" stroke="#6F6555" stroke-width="2" stroke-linecap="round"/>
+<path d="M226 654 L218 658 L218 650 Z" fill="#6F6555"/>
+<rect x="230" y="632" width="112" height="44" fill="#F6E7D8" rx="10" stroke="#C8553D" stroke-width="1.5"/>
+<text x="286" y="660.5" font-size="18" fill="#B84C33" text-anchor="middle">SRAM</text>
+<text x="60" y="722" font-size="27" fill="#20241F">分块在片上算，</text>
+<text x="60" y="752" font-size="27" fill="#20241F">不写回显存</text>
+<rect x="384" y="496" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="512" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="533.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">04</text>
+<text x="690" y="536" font-size="20" fill="#6F6555" text-anchor="end">解码</text>
+<text x="408" y="578" font-size="30" fill="#20241F">投机解码</text>
+<text x="408" y="602" font-size="20" fill="#6F6555">Speculative Decoding</text>
+<circle cx="443.25" cy="654" r="11" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="513.75" cy="654" r="11" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="584.25" cy="654" r="11" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="654.75" cy="654" r="11" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<path d="M438.25 654 L441.75 657.5 L448.25 649.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M508.75 654 L512.25 657.5 L518.75 649.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M579.25 654 L582.75 657.5 L589.25 649.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="408" y="722" font-size="27" fill="#20241F">小模型先猜，</text>
+<text x="408" y="752" font-size="27" fill="#20241F">大模型一次验</text>
+<rect x="36" y="792" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="808" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="829.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">05</text>
+<text x="342" y="832" font-size="20" fill="#6F6555" text-anchor="end">调度</text>
+<text x="60" y="874" font-size="30" fill="#20241F">连续批处理</text>
+<text x="60" y="898" font-size="20" fill="#6F6555">Continuous Batching</text>
+<text x="60" y="934.28" font-size="18" fill="#6F6555" font-weight="500">静态</text>
+<rect x="108" y="914" width="234" height="26" rx="3" fill="#EEE7D9" opacity="0.6"/>
+<rect x="108" y="914" width="79.56" height="26" rx="3" fill="#729DDF"/>
+<rect x="192.24" y="914" width="42.12" height="26" rx="3" fill="#729DDF"/>
+<text x="60" y="970.28" font-size="18" fill="#6F6555" font-weight="500">连续</text>
+<rect x="108" y="950" width="234" height="26" rx="3" fill="#EEE7D9" opacity="0.6"/>
+<rect x="112.68" y="950" width="84.24" height="26" rx="3" fill="#2F6FD0"/>
+<rect x="201.6" y="950" width="65.52" height="26" rx="3" fill="#2F6FD0"/>
+<rect x="276.48" y="950" width="42.12" height="26" rx="3" fill="#2F6FD0"/>
+<text x="60" y="1018" font-size="27" fill="#20241F">请求一走就补，</text>
+<text x="60" y="1048" font-size="27" fill="#20241F">GPU 不空等</text>
+<rect x="384" y="792" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="808" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="829.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">06</text>
+<text x="690" y="832" font-size="20" fill="#6F6555" text-anchor="end">压缩</text>
+<text x="408" y="874" font-size="30" fill="#20241F">量化</text>
+<text x="408" y="898" font-size="20" fill="#6F6555">INT4 Quantization</text>
+<rect x="433" y="932" width="40" height="50" fill="#2F6FD0" rx="5"/>
+<text x="453" y="924" font-size="18" fill="#6F6555" text-anchor="middle">16</text>
+<rect x="497" y="953" width="40" height="29" fill="#2C6E7A" rx="5"/>
+<text x="517" y="924" font-size="18" fill="#6F6555" text-anchor="middle">8</text>
+<rect x="561" y="963.5" width="40" height="18.5" fill="#1F7A5A" rx="5"/>
+<text x="581" y="924" font-size="18" fill="#6F6555" text-anchor="middle">4</text>
+<rect x="625" y="968.75" width="40" height="13.25" fill="#8A6410" rx="5"/>
+<text x="645" y="924" font-size="18" fill="#6F6555" text-anchor="middle">2</text>
+<text x="408" y="1018" font-size="27" fill="#20241F">压到 4 位，</text>
+<text x="408" y="1048" font-size="27" fill="#20241F">显存 ÷ 4</text>
+<rect x="36" y="1088" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="1104" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="1125.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">07</text>
+<text x="342" y="1128" font-size="20" fill="#6F6555" text-anchor="end">架构</text>
+<text x="60" y="1170" font-size="30" fill="#20241F">GQA / MQA</text>
+<text x="60" y="1194" font-size="20" fill="#6F6555">Grouped-Query</text>
+<line x1="77.625" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="77.625" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="112.875" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="112.875" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="148.125" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="148.125" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="183.375" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="183.375" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="218.625" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="218.625" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="253.875" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="253.875" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="289.125" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="289.125" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="324.375" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="324.375" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<circle cx="77.625" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="112.875" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="148.125" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="183.375" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="218.625" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="253.875" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="289.125" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="324.375" cy="1217" r="7" fill="#2F6FD0"/>
+<rect x="156.2" y="1260" width="32" height="22" rx="5" fill="#2F6FD0"/>
+<rect x="213.8" y="1260" width="32" height="22" rx="5" fill="#2F6FD0"/>
+<text x="172.2" y="1277.5" font-size="18" fill="#FFFFFF" text-anchor="middle">KV</text>
+<text x="229.8" y="1277.5" font-size="18" fill="#FFFFFF" text-anchor="middle">KV</text>
+<text x="60" y="1314" font-size="27" fill="#20241F">多 Q 头共用 KV，</text>
+<text x="60" y="1344" font-size="27" fill="#20241F">缓存成倍缩小</text>
+<rect x="384" y="1088" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="1104" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="1125.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">08</text>
+<text x="690" y="1128" font-size="20" fill="#6F6555" text-anchor="end">复用</text>
+<text x="408" y="1170" font-size="30" fill="#20241F">前缀缓存</text>
+<text x="408" y="1194" font-size="20" fill="#6F6555">Prefix Caching</text>
+<text x="408" y="1251.5" font-size="18" fill="#6F6555">前缀</text>
+<rect x="466" y="1210" width="199.8" height="18" rx="4" fill="#C8553D"/>
+<rect x="667.8" y="1210" width="22.2" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="466" y="1236" width="99" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="567" y="1236" width="99" height="18" rx="4" fill="#C8553D"/>
+<rect x="668" y="1236" width="22" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="466" y="1262" width="66" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="534" y="1262" width="132" height="18" rx="4" fill="#C8553D"/>
+<rect x="668" y="1262" width="22" height="18" rx="4" fill="#EEE7D9"/>
+<text x="408" y="1314" font-size="27" fill="#20241F">相同前缀只算一次，</text>
+<text x="408" y="1344" font-size="27" fill="#20241F">后续复用</text>
+<line x1="36" y1="1390" x2="714" y2="1390" stroke="#E7DFCF" stroke-width="1"/>
+<circle cx="36" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="1;0.22;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="58" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;1;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;1;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="102" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;1;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="124" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;1;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="146" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;1;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="168" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;1;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="190" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;0.22;1" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<text x="714" y="1410" font-size="20" fill="#5F5A50" font-weight="500" text-anchor="end">示例数据 · 非实测</text>
+</svg></div>
+  </section>
+  <section class="col">
+    <p class="cap">430 手机宽 · width:100% 自动缩放</p>
+    <div class="phone"><svg xmlns="http://www.w3.org/2000/svg" width="750" height="1450" viewBox="0 0 750 1450" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>大模型推理加速的 8 个技巧</title>
+<rect x="0" y="0" width="750" height="1450" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1420" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1420" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">INFER / 08</text>
+<text x="36" y="124" font-size="40" fill="#20241F" font-weight="700">大模型推理加速的 8 个技巧</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">vLLM 等框架的常见招式</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">08</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;348 0;348 0;0 296;0 296;348 296;348 296;0 592;0 592;348 592;348 592;0 888;0 888;348 888;348 888;348 888" keyTimes="0.00000;0.10250;0.12500;0.22750;0.25000;0.35250;0.37500;0.47750;0.50000;0.60250;0.62500;0.72750;0.75000;0.85250;0.87500;0.97750;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="30" y="194" width="342" height="292" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="194" width="342" height="292" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="200" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">01</text>
+<text x="342" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="60" y="282" font-size="30" fill="#20241F">KV 缓存</text>
+<text x="60" y="306" font-size="20" fill="#6F6555">KV Cache</text>
+<text x="60" y="339.5" font-size="18" fill="#6F6555">不缓存</text>
+<rect x="118" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="137" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="156" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="175" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="194" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="213" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="232" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="251" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="270" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="289" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="308" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<rect x="327" y="324" width="15" height="18" rx="4" fill="#C8553D"/>
+<text x="60" y="381.5" font-size="18" fill="#6F6555">缓存</text>
+<rect x="118" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="137" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="156" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="175" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="194" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="213" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="232" y="366" width="15" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="251" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="270" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="289" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="308" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="327" y="366" width="15" height="18" rx="4" fill="#EEE7D9"/>
+<text x="60" y="426" font-size="27" fill="#20241F">缓存 K/V，</text>
+<text x="60" y="456" font-size="27" fill="#20241F">只算新 token</text>
+<rect x="384" y="200" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">02</text>
+<text x="690" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="408" y="282" font-size="30" fill="#20241F">分页注意力</text>
+<text x="408" y="306" font-size="20" fill="#6F6555">PagedAttention</text>
+<text x="408" y="339.5" font-size="18" fill="#6F6555">连续</text>
+<rect x="466" y="324" width="224" height="18" fill="#6594DC" rx="4"/>
+<text x="408" y="381.5" font-size="18" fill="#6F6555">分块</text>
+<rect x="466" y="366" width="80.625" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="549.625" y="366" width="53.75" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="606.375" y="366" width="26.875" height="18" rx="4" fill="#1F7A5A"/>
+<rect x="636.25" y="366" width="53.75" height="18" rx="4" fill="#EEE7D9"/>
+<text x="408" y="426" font-size="27" fill="#20241F">KV 按块分配，</text>
+<text x="408" y="456" font-size="27" fill="#20241F">像分页</text>
+<rect x="36" y="496" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="512" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="533.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">03</text>
+<text x="342" y="536" font-size="20" fill="#6F6555" text-anchor="end">算子</text>
+<text x="60" y="578" font-size="30" fill="#20241F">分块注意力</text>
+<text x="60" y="602" font-size="20" fill="#6F6555">FlashAttention</text>
+<rect x="60" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="131.5" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="155.3333" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="616" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="60" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="635.75" width="20.8333" height="16.75" fill="#C8553D" rx="2"/>
+<rect x="131.5" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="155.3333" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="635.75" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="60" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="131.5" y="655.5" width="20.8333" height="16.75" fill="#C8553D" rx="2"/>
+<rect x="155.3333" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="655.5" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="60" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="83.8333" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="107.6667" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="131.5" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="155.3333" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<rect x="179.1667" y="675.25" width="20.8333" height="16.75" fill="#EEE7D9" rx="2"/>
+<line x1="204" y1="654" x2="226" y2="654" stroke="#6F6555" stroke-width="2" stroke-linecap="round"/>
+<path d="M226 654 L218 658 L218 650 Z" fill="#6F6555"/>
+<rect x="230" y="632" width="112" height="44" fill="#F6E7D8" rx="10" stroke="#C8553D" stroke-width="1.5"/>
+<text x="286" y="660.5" font-size="18" fill="#B84C33" text-anchor="middle">SRAM</text>
+<text x="60" y="722" font-size="27" fill="#20241F">分块在片上算，</text>
+<text x="60" y="752" font-size="27" fill="#20241F">不写回显存</text>
+<rect x="384" y="496" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="512" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="533.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">04</text>
+<text x="690" y="536" font-size="20" fill="#6F6555" text-anchor="end">解码</text>
+<text x="408" y="578" font-size="30" fill="#20241F">投机解码</text>
+<text x="408" y="602" font-size="20" fill="#6F6555">Speculative Decoding</text>
+<circle cx="443.25" cy="654" r="11" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="513.75" cy="654" r="11" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="584.25" cy="654" r="11" fill="#FFFFFF" stroke="#1F7A5A" stroke-width="2"/>
+<circle cx="654.75" cy="654" r="11" fill="#FFFFFF" stroke="#5F5A50" stroke-width="2"/>
+<path d="M438.25 654 L441.75 657.5 L448.25 649.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M508.75 654 L512.25 657.5 L518.75 649.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M579.25 654 L582.75 657.5 L589.25 649.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="408" y="722" font-size="27" fill="#20241F">小模型先猜，</text>
+<text x="408" y="752" font-size="27" fill="#20241F">大模型一次验</text>
+<rect x="36" y="792" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="808" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="829.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">05</text>
+<text x="342" y="832" font-size="20" fill="#6F6555" text-anchor="end">调度</text>
+<text x="60" y="874" font-size="30" fill="#20241F">连续批处理</text>
+<text x="60" y="898" font-size="20" fill="#6F6555">Continuous Batching</text>
+<text x="60" y="934.28" font-size="18" fill="#6F6555" font-weight="500">静态</text>
+<rect x="108" y="914" width="234" height="26" rx="3" fill="#EEE7D9" opacity="0.6"/>
+<rect x="108" y="914" width="79.56" height="26" rx="3" fill="#729DDF"/>
+<rect x="192.24" y="914" width="42.12" height="26" rx="3" fill="#729DDF"/>
+<text x="60" y="970.28" font-size="18" fill="#6F6555" font-weight="500">连续</text>
+<rect x="108" y="950" width="234" height="26" rx="3" fill="#EEE7D9" opacity="0.6"/>
+<rect x="112.68" y="950" width="84.24" height="26" rx="3" fill="#2F6FD0"/>
+<rect x="201.6" y="950" width="65.52" height="26" rx="3" fill="#2F6FD0"/>
+<rect x="276.48" y="950" width="42.12" height="26" rx="3" fill="#2F6FD0"/>
+<text x="60" y="1018" font-size="27" fill="#20241F">请求一走就补，</text>
+<text x="60" y="1048" font-size="27" fill="#20241F">GPU 不空等</text>
+<rect x="384" y="792" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="808" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="829.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">06</text>
+<text x="690" y="832" font-size="20" fill="#6F6555" text-anchor="end">压缩</text>
+<text x="408" y="874" font-size="30" fill="#20241F">量化</text>
+<text x="408" y="898" font-size="20" fill="#6F6555">INT4 Quantization</text>
+<rect x="433" y="932" width="40" height="50" fill="#2F6FD0" rx="5"/>
+<text x="453" y="924" font-size="18" fill="#6F6555" text-anchor="middle">16</text>
+<rect x="497" y="953" width="40" height="29" fill="#2C6E7A" rx="5"/>
+<text x="517" y="924" font-size="18" fill="#6F6555" text-anchor="middle">8</text>
+<rect x="561" y="963.5" width="40" height="18.5" fill="#1F7A5A" rx="5"/>
+<text x="581" y="924" font-size="18" fill="#6F6555" text-anchor="middle">4</text>
+<rect x="625" y="968.75" width="40" height="13.25" fill="#8A6410" rx="5"/>
+<text x="645" y="924" font-size="18" fill="#6F6555" text-anchor="middle">2</text>
+<text x="408" y="1018" font-size="27" fill="#20241F">压到 4 位，</text>
+<text x="408" y="1048" font-size="27" fill="#20241F">显存 ÷ 4</text>
+<rect x="36" y="1088" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="1104" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="1125.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">07</text>
+<text x="342" y="1128" font-size="20" fill="#6F6555" text-anchor="end">架构</text>
+<text x="60" y="1170" font-size="30" fill="#20241F">GQA / MQA</text>
+<text x="60" y="1194" font-size="20" fill="#6F6555">Grouped-Query</text>
+<line x1="77.625" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="77.625" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="112.875" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="112.875" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="148.125" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="148.125" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="183.375" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="183.375" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="218.625" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="218.625" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="253.875" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="253.875" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="289.125" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="289.125" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="324.375" y1="1217" x2="172.2" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<line x1="324.375" y1="1217" x2="229.8" y2="1271" stroke="#2F6FD0" stroke-width="1.5" opacity="0.35"/>
+<circle cx="77.625" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="112.875" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="148.125" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="183.375" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="218.625" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="253.875" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="289.125" cy="1217" r="7" fill="#2F6FD0"/>
+<circle cx="324.375" cy="1217" r="7" fill="#2F6FD0"/>
+<rect x="156.2" y="1260" width="32" height="22" rx="5" fill="#2F6FD0"/>
+<rect x="213.8" y="1260" width="32" height="22" rx="5" fill="#2F6FD0"/>
+<text x="172.2" y="1277.5" font-size="18" fill="#FFFFFF" text-anchor="middle">KV</text>
+<text x="229.8" y="1277.5" font-size="18" fill="#FFFFFF" text-anchor="middle">KV</text>
+<text x="60" y="1314" font-size="27" fill="#20241F">多 Q 头共用 KV，</text>
+<text x="60" y="1344" font-size="27" fill="#20241F">缓存成倍缩小</text>
+<rect x="384" y="1088" width="330" height="280" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="1104" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="1125.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">08</text>
+<text x="690" y="1128" font-size="20" fill="#6F6555" text-anchor="end">复用</text>
+<text x="408" y="1170" font-size="30" fill="#20241F">前缀缓存</text>
+<text x="408" y="1194" font-size="20" fill="#6F6555">Prefix Caching</text>
+<text x="408" y="1251.5" font-size="18" fill="#6F6555">前缀</text>
+<rect x="466" y="1210" width="199.8" height="18" rx="4" fill="#C8553D"/>
+<rect x="667.8" y="1210" width="22.2" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="466" y="1236" width="99" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="567" y="1236" width="99" height="18" rx="4" fill="#C8553D"/>
+<rect x="668" y="1236" width="22" height="18" rx="4" fill="#EEE7D9"/>
+<rect x="466" y="1262" width="66" height="18" rx="4" fill="#2F6FD0"/>
+<rect x="534" y="1262" width="132" height="18" rx="4" fill="#C8553D"/>
+<rect x="668" y="1262" width="22" height="18" rx="4" fill="#EEE7D9"/>
+<text x="408" y="1314" font-size="27" fill="#20241F">相同前缀只算一次，</text>
+<text x="408" y="1344" font-size="27" fill="#20241F">后续复用</text>
+<line x1="36" y1="1390" x2="714" y2="1390" stroke="#E7DFCF" stroke-width="1"/>
+<circle cx="36" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="1;0.22;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="58" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;1;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;1;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="102" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;1;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="124" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;1;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="146" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;1;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="168" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;1;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="190" cy="1406" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;0.22;1" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<text x="714" y="1410" font-size="20" fill="#5F5A50" font-weight="500" text-anchor="end">示例数据 · 非实测</text>
+</svg></div>
+  </section>
+</div>
+<div class="summary">
+  <strong>grid8</strong> · 750×1450 · <code>grid8: 18.7 KB | elements 218 | anims 9 | cards 8/8 | click 0 | body@345 12.4px | PASS</code>
+</div>
+</body>
+</html>

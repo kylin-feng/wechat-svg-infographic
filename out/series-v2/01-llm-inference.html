@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>grid8 · 750/430 预览</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #E8E1D4; color: #20241F;
+         font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .stage { display: flex; gap: 28px; align-items: flex-start; justify-content: center;
+           padding: 24px; }
+  .col { flex: 0 0 auto; min-width: 0; max-width: 100%; }
+  .cap { font-size: 13px; line-height: 1.6; color: #6B6458; margin: 0 0 8px 4px;
+         letter-spacing: .5px; }
+  .full-scroll { width: 750px; overflow-x: auto; background: #FFFFFF;
+                 border-radius: 18px; box-shadow: 0 18px 50px rgba(45,36,22,.16); }
+  .full-scroll svg { display: block; border-radius: 18px; overflow: hidden; }
+  .phone { width: 430px; background: #FFFFFF; border-radius: 30px; padding: 12px;
+           box-shadow: 0 18px 50px rgba(45,36,22,.22); }
+  .phone svg { display: block; border-radius: 20px; overflow: hidden; }
+  .summary { margin: 28px auto 40px; max-width: 1210px; background: #FFFDF7;
+             border: 1px solid #DDD3C0; border-radius: 14px; padding: 14px 18px;
+             font-size: 13px; line-height: 1.7; color: #5F5A50; }
+  .summary code { font-family: ui-monospace, Menlo, Consolas, monospace;
+                  font-size: 12px; color: #20241F; }
+  @media (max-width: 1250px) {
+    .stage { flex-direction: column; align-items: center; }
+    .col { max-width: 100%; overflow-x: auto; }
+    .phone { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <section class="col">
+    <p class="cap">750 设计宽 · 原尺寸 · 可横向滚动</p>
+    <div class="full-scroll"><svg xmlns="http://www.w3.org/2000/svg" width="750" height="1575" viewBox="0 0 750 1575" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>大模型推理加速的 8 个技巧</title>
+<rect x="0" y="0" width="750" height="1575" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1545" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1545" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">INFER / 08</text>
+<text x="36" y="124" font-size="40" fill="#20241F" font-weight="700">大模型推理加速的 8 个技巧</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">vLLM 等框架的常见招式</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">08</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;348 0;348 0;0 326;0 326;348 326;348 326;0 652;0 652;348 652;348 652;0 978;0 978;348 978;348 978;348 978" keyTimes="0.00000;0.10250;0.12500;0.22750;0.25000;0.35250;0.37500;0.47750;0.50000;0.60250;0.62500;0.72750;0.75000;0.85250;0.87500;0.97750;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="30" y="194" width="342" height="322" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="194" width="342" height="322" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="200" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">01</text>
+<text x="342" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="60" y="282" font-size="30" fill="#20241F">KV 缓存</text>
+<text x="60" y="306" font-size="20" fill="#6F6555">KV Cache</text>
+<text x="60" y="335" font-size="18" fill="#6F6555">不缓存</text>
+<text x="60" y="363" font-size="18" fill="#6F6555">缓存</text>
+<text x="210" y="417" font-size="18" fill="#20241F" text-anchor="middle">算 28 → 7</text>
+<rect x="116" y="320" width="226" height="16" fill="#EEE7D9" rx="4"/>
+<rect x="116" y="320" width="226" height="16" fill="#C8553D" rx="4"/>
+<rect x="132.0833" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="151.1667" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="170.25" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="189.3333" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="208.4167" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="227.5" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="246.5833" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="265.6667" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="284.75" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="303.8333" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="322.9167" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="116" y="348" width="226" height="16" fill="#EEE7D9" rx="4"/>
+<rect x="116" y="348" width="130.5833" height="16" fill="#6997DD" rx="4"/>
+<g transform="translate(116 348)"><g><animateTransform attributeName="transform" type="scale" values="0 1;0 1;0.1232 1;0.2693 1;0.4154 1;0.5616 1;0.7077 1;0.8539 1;1 1;1 1;1 1" keyTimes="0.00000;0.00250;0.00792;0.01333;0.01875;0.02417;0.02958;0.03500;0.04042;0.12500;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="130.5833" height="16" fill="#2F6FD0" rx="3"/></g></g>
+<rect x="132.0833" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="151.1667" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="170.25" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="189.3333" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="208.4167" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="227.5" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="246.5833" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="265.6667" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="284.75" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="303.8333" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="322.9167" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="249.5833" y="348" width="16.0833" height="16" fill="#D78573" rx="2"/>
+<rect x="249.5833" y="348" width="16.0833" height="16" fill="#C8553D" rx="2"><animate attributeName="opacity" values="0;0;1;1;1" keyTimes="0.00000;0.04792;0.05833;0.12500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<circle cx="257.625" cy="387" r="7" fill="#C8553D"><animateTransform attributeName="transform" type="translate" values="-185.625 0;0 0;0 0;0 0" keyTimes="0.00000;0.06458;0.12500;1.00000" dur="24s" repeatCount="indefinite"/></circle>
+<rect x="241" y="421" width="12" height="2.5" fill="#8A6410" rx="1"/>
+<text x="60" y="458" font-size="27" fill="#20241F">缓存 K/V，</text>
+<text x="60" y="488" font-size="27" fill="#20241F">只算新 token</text>
+<rect x="384" y="200" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">02</text>
+<text x="690" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="408" y="282" font-size="30" fill="#20241F">分页注意力</text>
+<text x="408" y="306" font-size="20" fill="#6F6555">PagedAttention</text>
+<text x="408" y="336" font-size="18" fill="#6F6555">逻辑</text>
+<text x="408" y="374" font-size="18" fill="#6F6555">物理</text>
+<path d="M479.5 340 L479.5 369" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M540.5 340 L571 340 L571 347 L662.5 347 L662.5 369" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M601.5 340 L571 340 L571 381 L601.5 381 L601.5 393" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M662.5 340 L632 340 L632 351 L540.5 351 L540.5 369" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M479.5 340 L479.5 369" fill="none" stroke="#2F6FD0" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.13125;0.13958;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M540.5 340 L571 340 L571 347 L662.5 347 L662.5 369" fill="none" stroke="#2C6E7A" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.14375;0.15208;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M601.5 340 L571 340 L571 381 L601.5 381 L601.5 393" fill="none" stroke="#8A6410" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.15625;0.16458;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M662.5 340 L632 340 L632 351 L540.5 351 L540.5 369" fill="none" stroke="#6B4BB8" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.16875;0.17708;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="452" y="322" width="55" height="18" fill="#2F6FD0" rx="3"/>
+<rect x="513" y="322" width="55" height="18" fill="#2C6E7A" rx="3"/>
+<rect x="574" y="322" width="55" height="18" fill="#8A6410" rx="3"/>
+<rect x="635" y="322" width="55" height="18" fill="#6B4BB8" rx="3"/>
+<rect x="452" y="360" width="55" height="18" fill="#6D9ADE" rx="3" stroke="#2F6FD0" stroke-width="1.5"/>
+<rect x="513" y="360" width="55" height="18" fill="#9781CD" rx="3" stroke="#6B4BB8" stroke-width="1.5"/>
+<rect x="574" y="360" width="55" height="18" fill="#FFF9EE" rx="3" stroke="#C0492F" stroke-width="1.6"><animate attributeName="opacity" values="1;1;0.4;0.4;1;1;1;1" keyTimes="0.00000;0.12483;0.12500;0.16250;0.17917;0.21667;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<text x="601.5" y="374" font-size="18" fill="#C0492F" text-anchor="middle">空</text>
+<rect x="635" y="360" width="55" height="18" fill="#6B9AA2" rx="3" stroke="#2C6E7A" stroke-width="1.5"/>
+<rect x="452" y="384" width="55" height="18" fill="#EEE7D9" rx="3" stroke="#E7DFCF" stroke-width="1"/>
+<rect x="513" y="384" width="55" height="18" fill="#EEE7D9" rx="3" stroke="#E7DFCF" stroke-width="1"/>
+<rect x="574" y="384" width="55" height="18" fill="#AD9258" rx="3" stroke="#8A6410" stroke-width="1.5"/>
+<rect x="635" y="384" width="55" height="18" fill="#EEE7D9" rx="3" stroke="#E7DFCF" stroke-width="1"/>
+<text x="408" y="458" font-size="27" fill="#20241F">KV 按块分配，</text>
+<text x="408" y="488" font-size="27" fill="#20241F">像分页</text>
+<rect x="36" y="526" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="542" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="563.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">03</text>
+<text x="342" y="566" font-size="20" fill="#6F6555" text-anchor="end">算子</text>
+<text x="60" y="608" font-size="30" fill="#20241F">分块注意力</text>
+<text x="60" y="632" font-size="20" fill="#6F6555">FlashAttention</text>
+<text x="60" y="722" font-size="18" fill="#6F6555">HBM</text>
+<text x="146" y="734" font-size="18" fill="#C0492F">写回 0</text>
+<rect x="60" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="650" width="12" height="12" fill="#F6E7D8" rx="2" stroke="#C8553D" stroke-width="1.5"><animateTransform attributeName="transform" type="translate" values="28 14;28 14;0 0;14 0;28 0;42 0;0 14;14 14;28 14;28 14;28 14" keyTimes="0.00000;0.24983;0.25000;0.26042;0.27292;0.28542;0.29792;0.31042;0.32292;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<line x1="120" y1="676" x2="142" y2="676" stroke="#6F6555" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M142 676 L136 679 L136 673 Z" fill="#6F6555"/>
+<rect x="146" y="650" width="140" height="62" fill="#FFF9EE" rx="8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="216" y="666" font-size="18" fill="#2F6FD0" font-weight="600" text-anchor="middle">SRAM</text>
+<rect x="156" y="672" width="120" height="9" fill="#6393DC" rx="2"/>
+<rect x="156" y="684" width="120" height="9" fill="#61929B" rx="2"/>
+<rect x="156" y="696" width="120" height="9" fill="#579B83" rx="2"/>
+<rect x="156" y="672" width="120" height="9" fill="#2F6FD0" rx="2"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.24983;0.25000;0.27708;0.28250;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="156" y="684" width="120" height="9" fill="#2C6E7A" rx="2"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.24983;0.25000;0.29583;0.30125;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="156" y="696" width="120" height="9" fill="#1F7A5A" rx="2"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.24983;0.25000;0.31458;0.32000;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<text x="60" y="784" font-size="27" fill="#20241F">分块在片上算，</text>
+<text x="60" y="814" font-size="27" fill="#20241F">不写回显存</text>
+<rect x="384" y="526" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="542" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="563.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">04</text>
+<text x="690" y="566" font-size="20" fill="#6F6555" text-anchor="end">解码</text>
+<text x="408" y="608" font-size="30" fill="#20241F">投机解码</text>
+<text x="408" y="632" font-size="20" fill="#6F6555">Speculative Decoding</text>
+<text x="414" y="738" font-size="18" fill="#1F7A5A">接受 3</text>
+<text x="576" y="738" font-size="18" fill="#C0492F">重算 1</text>
+<rect x="422" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="433" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="433" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="433" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="490" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="501" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="501" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="501" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="558" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="569" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="569" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="569" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="626" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="637" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="637" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="637" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<g><animate attributeName="opacity" values="1;1;0;1;1;1" keyTimes="0.00000;0.37483;0.37500;0.38542;0.50000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="422" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="433" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="433" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="433" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="490" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="501" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="501" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="501" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="558" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="569" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="569" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="569" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="626" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="637" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="637" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="637" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/></g>
+<path d="M439 698 L442.5 701.5 L449 693.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"><animate attributeName="stroke-dashoffset" values="0;0;16;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.39792;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M507 698 L510.5 701.5 L517 693.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"><animate attributeName="stroke-dashoffset" values="0;0;16;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.41042;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M575 698 L578.5 701.5 L585 693.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"><animate attributeName="stroke-dashoffset" values="0;0;16;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.42292;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M643 693 L653 703 M653 693 L643 703" fill="none" stroke="#C0492F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="14.5" stroke-dashoffset="14.5"><animate attributeName="stroke-dashoffset" values="0;0;14.5;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.44167;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<text x="408" y="784" font-size="27" fill="#20241F">小模型先猜，</text>
+<text x="408" y="814" font-size="27" fill="#20241F">大模型一次验</text>
+<rect x="36" y="852" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="868" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="889.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">05</text>
+<text x="342" y="892" font-size="20" fill="#6F6555" text-anchor="end">调度</text>
+<text x="60" y="934" font-size="30" fill="#20241F">连续批处理</text>
+<text x="60" y="958" font-size="20" fill="#6F6555">Continuous Batching</text>
+<text x="60" y="990" font-size="18" fill="#6F6555">GPU 批</text>
+<text x="64" y="1068" font-size="18" fill="#20241F">利用率 59% → 92%</text>
+<rect x="124" y="976" width="218" height="22" fill="#EEE7D9" rx="4"/>
+<rect x="124" y="976" width="47.96" height="22" fill="#2F6FD0" rx="3"/>
+<rect x="176.32" y="976" width="43.6" height="22" fill="#2C6E7A" rx="3"/>
+<rect x="224.28" y="976" width="21.8" height="22" fill="#6B4BB8" rx="3"/>
+<rect x="250.44" y="976" width="39.24" height="22" fill="#8DB0E5" rx="3"><animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0.00000;0.49983;0.50000;0.52083;0.62500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="250.44" y="976" width="39.24" height="22" fill="#B39A64" rx="3"/>
+<rect x="250.44" y="976" width="39.24" height="22" fill="#8A6410" rx="3"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.49983;0.50000;0.52917;0.53958;0.62500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<path d="M124 1042 L342 1042" fill="none" stroke="#EEE7D9" stroke-width="6" stroke-linecap="round"/>
+<path d="M124 1042 L342 1042" fill="none" stroke="#1F7A5A" stroke-width="6" stroke-linecap="round" stroke-dasharray="218" stroke-dashoffset="89.38"><animate attributeName="stroke-dashoffset" values="17.44;17.44;89.38;89.38;17.44;17.44;17.44" keyTimes="0.00000;0.49983;0.50000;0.52083;0.60417;0.62500;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<text x="60" y="1110" font-size="27" fill="#20241F">请求一走就补，</text>
+<text x="60" y="1140" font-size="27" fill="#20241F">GPU 不空等</text>
+<rect x="384" y="852" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="868" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="889.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">06</text>
+<text x="690" y="892" font-size="20" fill="#6F6555" text-anchor="end">压缩</text>
+<text x="408" y="934" font-size="30" fill="#20241F">量化</text>
+<text x="408" y="958" font-size="20" fill="#6F6555">INT4 Quantization</text>
+<text x="408" y="983" font-size="18" fill="#6F6555">16</text>
+<text x="408" y="1005" font-size="18" fill="#6F6555">8</text>
+<text x="408" y="1027" font-size="18" fill="#6F6555">4</text>
+<text x="408" y="1049" font-size="18" fill="#6F6555">2</text>
+<rect x="446" y="970" width="200" height="16" fill="#2F6FD0" rx="4"/>
+<g transform="translate(446 992)"><g><animateTransform attributeName="transform" type="scale" values="0.5 1;0.5 1;1 1;1 1;0.5 1;0.5 1;0.5 1" keyTimes="0.00000;0.62483;0.62500;0.63333;0.65833;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="200" height="16" fill="#2C6E7A" rx="3"/></g></g>
+<g transform="translate(446 1014)"><g><animateTransform attributeName="transform" type="scale" values="0.25 1;0.25 1;1 1;1 1;0.25 1;0.25 1;0.25 1" keyTimes="0.00000;0.62483;0.62500;0.66250;0.68750;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="200" height="16" fill="#1F7A5A" rx="3"/></g></g>
+<g transform="translate(446 1036)"><g><animateTransform attributeName="transform" type="scale" values="0.125 1;0.125 1;1 1;1 1;0.125 1;0.125 1;0.125 1" keyTimes="0.00000;0.62483;0.62500;0.69167;0.71667;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="200" height="16" fill="#8A6410" rx="3"/></g></g>
+<g transform="translate(626 1054)"><g><animateTransform attributeName="transform" type="translate" values="-154.75 0;-154.75 0;0 0;-94.85 0;-154.75 0;-154.75 0;-154.75 0" keyTimes="0.00000;0.62483;0.62500;0.67500;0.71667;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="-27" y="0" width="54" height="24" fill="#F6E7D8" rx="11"/></g></g>
+<text x="646" y="1074" font-size="18" fill="#6F6555" text-anchor="end">14GB</text>
+<text x="546" y="1074" font-size="18" fill="#6F6555" text-anchor="end">7GB</text>
+<text x="496" y="1074" font-size="18" fill="#6F6555" text-anchor="end">3.5GB</text>
+<text x="408" y="1110" font-size="27" fill="#20241F">压到 4 位，</text>
+<text x="408" y="1140" font-size="27" fill="#20241F">显存 ÷ 4</text>
+<rect x="36" y="1178" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="1194" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="1215.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">07</text>
+<text x="342" y="1218" font-size="20" fill="#6F6555" text-anchor="end">架构</text>
+<text x="60" y="1260" font-size="30" fill="#20241F">GQA / MQA</text>
+<text x="60" y="1284" font-size="20" fill="#6F6555">Grouped-Query</text>
+<path d="M80 1310 L132.2 1378 L114.8 1310 L132.2 1378 L149.6 1310 L132.2 1378 L184.4 1310 L132.2 1378" fill="none" stroke="#6F6555" stroke-width="1.1" opacity="0.25"/>
+<path d="M80 1310 L132.2 1378 L114.8 1310 L132.2 1378 L149.6 1310 L132.2 1378 L184.4 1310 L132.2 1378" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-dasharray="537.9397" stroke-dashoffset="537.9397" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;0;537.9397;0;0;0" keyTimes="0.00000;0.74983;0.75000;0.82917;0.87500;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M219.2 1310 L271.4 1378 L254 1310 L271.4 1378 L288.8 1310 L271.4 1378 L323.6 1310 L271.4 1378" fill="none" stroke="#6F6555" stroke-width="1.1" opacity="0.25"/>
+<path d="M219.2 1310 L271.4 1378 L254 1310 L271.4 1378 L288.8 1310 L271.4 1378 L323.6 1310 L271.4 1378" fill="none" stroke="#2C6E7A" stroke-width="1.5" stroke-dasharray="537.9397" stroke-dashoffset="537.9397" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;0;537.9397;0;0;0" keyTimes="0.00000;0.74983;0.75000;0.82917;0.87500;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<circle cx="80" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="114.8" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="149.6" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="184.4" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="219.2" cy="1310" r="6" fill="#2C6E7A"/>
+<circle cx="254" cy="1310" r="6" fill="#2C6E7A"/>
+<circle cx="288.8" cy="1310" r="6" fill="#2C6E7A"/>
+<circle cx="323.6" cy="1310" r="6" fill="#2C6E7A"/>
+<rect x="105.2" y="1378" width="54" height="24" fill="#2F6FD0" rx="5"/>
+<text x="132.2" y="1394" font-size="18" fill="#FFFFFF" font-weight="600" text-anchor="middle">KV</text>
+<rect x="244.4" y="1378" width="54" height="24" fill="#2C6E7A" rx="5"/>
+<text x="271.4" y="1394" font-size="18" fill="#FFFFFF" font-weight="600" text-anchor="middle">KV</text>
+<g><animate attributeName="opacity" values="0.35;0.35;0.35;1;0.35;0.9;0.35;0.35" keyTimes="0.00000;0.74983;0.75000;0.77917;0.80417;0.82917;0.87500;1.00000" dur="24s" repeatCount="indefinite"/><rect x="101.2" y="1374" width="62" height="32" fill="none" rx="7" stroke="#2F6FD0" stroke-width="2"/>
+<rect x="240.4" y="1374" width="62" height="32" fill="none" rx="7" stroke="#2C6E7A" stroke-width="2"/></g>
+<text x="60" y="1436" font-size="27" fill="#20241F">多 Q 头共用 KV，</text>
+<text x="60" y="1466" font-size="27" fill="#20241F">缓存成倍缩小</text>
+<rect x="384" y="1178" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="1194" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="1215.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">08</text>
+<text x="690" y="1218" font-size="20" fill="#6F6555" text-anchor="end">复用</text>
+<text x="408" y="1260" font-size="30" fill="#20241F">前缀缓存</text>
+<text x="408" y="1284" font-size="20" fill="#6F6555">Prefix Caching</text>
+<text x="408" y="1309" font-size="18" fill="#6F6555">1</text>
+<text x="408" y="1335" font-size="18" fill="#6F6555">2</text>
+<text x="408" y="1361" font-size="18" fill="#6F6555">3</text>
+<rect x="432" y="1296" width="128" height="68" fill="#598CD9" rx="3"><animate attributeName="opacity" values="0.55;0.55;0.25;1;0.6;0.55" keyTimes="0.00000;0.87483;0.87500;0.91250;0.93333;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="432" y="1296" width="127" height="16" rx="3" fill="#2F6FD0"/>
+<rect x="561" y="1296" width="127" height="16" rx="3" fill="#C8553D"/>
+<rect x="432" y="1322" width="126" height="16" rx="3" fill="#2F6FD0"/>
+<rect x="560" y="1322" width="80.64" height="16" rx="3" fill="#1F7A5A"/>
+<rect x="642.64" y="1322" width="45.36" height="16" rx="3" fill="#EEE7D9"/>
+<rect x="432" y="1348" width="126" height="16" rx="3" fill="#2F6FD0"/>
+<rect x="560" y="1348" width="50.4" height="16" rx="3" fill="#1F7A5A"/>
+<rect x="612.4" y="1348" width="75.6" height="16" rx="3" fill="#EEE7D9"/>
+<rect x="661" y="1296" width="2" height="16" fill="#FFFFFF"/>
+<rect x="662" y="1296" width="26" height="16" fill="#947DCC" rx="3"/>
+<g transform="translate(662 1296)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;0 1;0 1;1 1;1 1" keyTimes="0.00000;0.87483;0.87500;0.93542;0.94792;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="26" height="16" fill="#6B4BB8" rx="3"/></g></g>
+<path d="M568 1390 L573 1395 L581 1382" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18" stroke-dashoffset="18"><animate attributeName="stroke-dashoffset" values="0;0;18;0;0" keyTimes="0.00000;0.87483;0.87500;0.95625;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="590" y="1376" width="64" height="24" fill="#1F7A5A" rx="7"/>
+<text x="622" y="1393" font-size="18" fill="#FFFFFF" font-weight="600" text-anchor="middle">命中</text>
+<text x="408" y="1436" font-size="27" fill="#20241F">相同前缀只算一次，</text>
+<text x="408" y="1466" font-size="27" fill="#20241F">后续复用</text>
+<line x1="36" y1="1508" x2="714" y2="1508" stroke="#E7DFCF" stroke-width="1"/>
+<circle cx="36" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="1;0.22;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="58" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;1;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;1;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="102" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;1;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="124" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;1;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="146" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;1;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="168" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;1;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="190" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;0.22;1" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<text x="714" y="1528" font-size="20" fill="#5F5A50" font-weight="500" text-anchor="end">示例数据 · 非实测</text>
+</svg></div>
+  </section>
+  <section class="col">
+    <p class="cap">430 手机宽 · width:100% 自动缩放</p>
+    <div class="phone"><svg xmlns="http://www.w3.org/2000/svg" width="750" height="1575" viewBox="0 0 750 1575" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>大模型推理加速的 8 个技巧</title>
+<rect x="0" y="0" width="750" height="1575" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1545" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1545" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">INFER / 08</text>
+<text x="36" y="124" font-size="40" fill="#20241F" font-weight="700">大模型推理加速的 8 个技巧</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">vLLM 等框架的常见招式</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">08</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;348 0;348 0;0 326;0 326;348 326;348 326;0 652;0 652;348 652;348 652;0 978;0 978;348 978;348 978;348 978" keyTimes="0.00000;0.10250;0.12500;0.22750;0.25000;0.35250;0.37500;0.47750;0.50000;0.60250;0.62500;0.72750;0.75000;0.85250;0.87500;0.97750;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="30" y="194" width="342" height="322" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="194" width="342" height="322" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="200" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">01</text>
+<text x="342" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="60" y="282" font-size="30" fill="#20241F">KV 缓存</text>
+<text x="60" y="306" font-size="20" fill="#6F6555">KV Cache</text>
+<text x="60" y="335" font-size="18" fill="#6F6555">不缓存</text>
+<text x="60" y="363" font-size="18" fill="#6F6555">缓存</text>
+<text x="210" y="417" font-size="18" fill="#20241F" text-anchor="middle">算 28 → 7</text>
+<rect x="116" y="320" width="226" height="16" fill="#EEE7D9" rx="4"/>
+<rect x="116" y="320" width="226" height="16" fill="#C8553D" rx="4"/>
+<rect x="132.0833" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="151.1667" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="170.25" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="189.3333" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="208.4167" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="227.5" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="246.5833" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="265.6667" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="284.75" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="303.8333" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="322.9167" y="320" width="3" height="16" fill="#FFFFFF"/>
+<rect x="116" y="348" width="226" height="16" fill="#EEE7D9" rx="4"/>
+<rect x="116" y="348" width="130.5833" height="16" fill="#6997DD" rx="4"/>
+<g transform="translate(116 348)"><g><animateTransform attributeName="transform" type="scale" values="0 1;0 1;0.1232 1;0.2693 1;0.4154 1;0.5616 1;0.7077 1;0.8539 1;1 1;1 1;1 1" keyTimes="0.00000;0.00250;0.00792;0.01333;0.01875;0.02417;0.02958;0.03500;0.04042;0.12500;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="130.5833" height="16" fill="#2F6FD0" rx="3"/></g></g>
+<rect x="132.0833" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="151.1667" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="170.25" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="189.3333" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="208.4167" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="227.5" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="246.5833" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="265.6667" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="284.75" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="303.8333" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="322.9167" y="348" width="3" height="16" fill="#FFFFFF"/>
+<rect x="249.5833" y="348" width="16.0833" height="16" fill="#D78573" rx="2"/>
+<rect x="249.5833" y="348" width="16.0833" height="16" fill="#C8553D" rx="2"><animate attributeName="opacity" values="0;0;1;1;1" keyTimes="0.00000;0.04792;0.05833;0.12500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<circle cx="257.625" cy="387" r="7" fill="#C8553D"><animateTransform attributeName="transform" type="translate" values="-185.625 0;0 0;0 0;0 0" keyTimes="0.00000;0.06458;0.12500;1.00000" dur="24s" repeatCount="indefinite"/></circle>
+<rect x="241" y="421" width="12" height="2.5" fill="#8A6410" rx="1"/>
+<text x="60" y="458" font-size="27" fill="#20241F">缓存 K/V，</text>
+<text x="60" y="488" font-size="27" fill="#20241F">只算新 token</text>
+<rect x="384" y="200" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="216" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="237.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">02</text>
+<text x="690" y="240" font-size="20" fill="#6F6555" text-anchor="end">显存</text>
+<text x="408" y="282" font-size="30" fill="#20241F">分页注意力</text>
+<text x="408" y="306" font-size="20" fill="#6F6555">PagedAttention</text>
+<text x="408" y="336" font-size="18" fill="#6F6555">逻辑</text>
+<text x="408" y="374" font-size="18" fill="#6F6555">物理</text>
+<path d="M479.5 340 L479.5 369" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M540.5 340 L571 340 L571 347 L662.5 347 L662.5 369" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M601.5 340 L571 340 L571 381 L601.5 381 L601.5 393" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M662.5 340 L632 340 L632 351 L540.5 351 L540.5 369" fill="none" stroke="#6F6555" stroke-width="1.2" opacity="0.28"/>
+<path d="M479.5 340 L479.5 369" fill="none" stroke="#2F6FD0" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.13125;0.13958;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M540.5 340 L571 340 L571 347 L662.5 347 L662.5 369" fill="none" stroke="#2C6E7A" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.14375;0.15208;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M601.5 340 L571 340 L571 381 L601.5 381 L601.5 393" fill="none" stroke="#8A6410" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.15625;0.16458;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M662.5 340 L632 340 L632 351 L540.5 351 L540.5 369" fill="none" stroke="#6B4BB8" stroke-width="1.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.7;0;0;0.7;0.7;0.7" keyTimes="0.00000;0.12483;0.12500;0.16875;0.17708;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="452" y="322" width="55" height="18" fill="#2F6FD0" rx="3"/>
+<rect x="513" y="322" width="55" height="18" fill="#2C6E7A" rx="3"/>
+<rect x="574" y="322" width="55" height="18" fill="#8A6410" rx="3"/>
+<rect x="635" y="322" width="55" height="18" fill="#6B4BB8" rx="3"/>
+<rect x="452" y="360" width="55" height="18" fill="#6D9ADE" rx="3" stroke="#2F6FD0" stroke-width="1.5"/>
+<rect x="513" y="360" width="55" height="18" fill="#9781CD" rx="3" stroke="#6B4BB8" stroke-width="1.5"/>
+<rect x="574" y="360" width="55" height="18" fill="#FFF9EE" rx="3" stroke="#C0492F" stroke-width="1.6"><animate attributeName="opacity" values="1;1;0.4;0.4;1;1;1;1" keyTimes="0.00000;0.12483;0.12500;0.16250;0.17917;0.21667;0.25000;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<text x="601.5" y="374" font-size="18" fill="#C0492F" text-anchor="middle">空</text>
+<rect x="635" y="360" width="55" height="18" fill="#6B9AA2" rx="3" stroke="#2C6E7A" stroke-width="1.5"/>
+<rect x="452" y="384" width="55" height="18" fill="#EEE7D9" rx="3" stroke="#E7DFCF" stroke-width="1"/>
+<rect x="513" y="384" width="55" height="18" fill="#EEE7D9" rx="3" stroke="#E7DFCF" stroke-width="1"/>
+<rect x="574" y="384" width="55" height="18" fill="#AD9258" rx="3" stroke="#8A6410" stroke-width="1.5"/>
+<rect x="635" y="384" width="55" height="18" fill="#EEE7D9" rx="3" stroke="#E7DFCF" stroke-width="1"/>
+<text x="408" y="458" font-size="27" fill="#20241F">KV 按块分配，</text>
+<text x="408" y="488" font-size="27" fill="#20241F">像分页</text>
+<rect x="36" y="526" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="542" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="563.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">03</text>
+<text x="342" y="566" font-size="20" fill="#6F6555" text-anchor="end">算子</text>
+<text x="60" y="608" font-size="30" fill="#20241F">分块注意力</text>
+<text x="60" y="632" font-size="20" fill="#6F6555">FlashAttention</text>
+<text x="60" y="722" font-size="18" fill="#6F6555">HBM</text>
+<text x="146" y="734" font-size="18" fill="#C0492F">写回 0</text>
+<rect x="60" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="650" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="664" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="678" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="74" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="88" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="102" y="692" width="12" height="12" fill="#EEE7D9" rx="1.5"/>
+<rect x="60" y="650" width="12" height="12" fill="#F6E7D8" rx="2" stroke="#C8553D" stroke-width="1.5"><animateTransform attributeName="transform" type="translate" values="28 14;28 14;0 0;14 0;28 0;42 0;0 14;14 14;28 14;28 14;28 14" keyTimes="0.00000;0.24983;0.25000;0.26042;0.27292;0.28542;0.29792;0.31042;0.32292;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<line x1="120" y1="676" x2="142" y2="676" stroke="#6F6555" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M142 676 L136 679 L136 673 Z" fill="#6F6555"/>
+<rect x="146" y="650" width="140" height="62" fill="#FFF9EE" rx="8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="216" y="666" font-size="18" fill="#2F6FD0" font-weight="600" text-anchor="middle">SRAM</text>
+<rect x="156" y="672" width="120" height="9" fill="#6393DC" rx="2"/>
+<rect x="156" y="684" width="120" height="9" fill="#61929B" rx="2"/>
+<rect x="156" y="696" width="120" height="9" fill="#579B83" rx="2"/>
+<rect x="156" y="672" width="120" height="9" fill="#2F6FD0" rx="2"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.24983;0.25000;0.27708;0.28250;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="156" y="684" width="120" height="9" fill="#2C6E7A" rx="2"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.24983;0.25000;0.29583;0.30125;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="156" y="696" width="120" height="9" fill="#1F7A5A" rx="2"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.24983;0.25000;0.31458;0.32000;0.37500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<text x="60" y="784" font-size="27" fill="#20241F">分块在片上算，</text>
+<text x="60" y="814" font-size="27" fill="#20241F">不写回显存</text>
+<rect x="384" y="526" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="542" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="563.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">04</text>
+<text x="690" y="566" font-size="20" fill="#6F6555" text-anchor="end">解码</text>
+<text x="408" y="608" font-size="30" fill="#20241F">投机解码</text>
+<text x="408" y="632" font-size="20" fill="#6F6555">Speculative Decoding</text>
+<text x="414" y="738" font-size="18" fill="#1F7A5A">接受 3</text>
+<text x="576" y="738" font-size="18" fill="#C0492F">重算 1</text>
+<rect x="422" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="433" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="433" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="433" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="490" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="501" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="501" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="501" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="558" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="569" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="569" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="569" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="626" y="646" width="44" height="26" fill="#447DD5" rx="6" stroke="#8DB0E5" stroke-width="1"/>
+<rect x="637" y="653" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="637" y="658" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<rect x="637" y="663" width="22" height="2.2" fill="#82A9E3" rx="1"/>
+<g><animate attributeName="opacity" values="1;1;0;1;1;1" keyTimes="0.00000;0.37483;0.37500;0.38542;0.50000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="422" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="433" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="433" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="433" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="490" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="501" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="501" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="501" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="558" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="569" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="569" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="569" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="626" y="646" width="44" height="26" fill="#5D8FDA" rx="6" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="637" y="653" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="637" y="658" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/>
+<rect x="637" y="663" width="22" height="2.2" fill="#2F6FD0" rx="1" opacity="0.55"/></g>
+<path d="M439 698 L442.5 701.5 L449 693.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"><animate attributeName="stroke-dashoffset" values="0;0;16;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.39792;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M507 698 L510.5 701.5 L517 693.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"><animate attributeName="stroke-dashoffset" values="0;0;16;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.41042;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M575 698 L578.5 701.5 L585 693.5" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16" stroke-dashoffset="16"><animate attributeName="stroke-dashoffset" values="0;0;16;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.42292;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M643 693 L653 703 M653 693 L643 703" fill="none" stroke="#C0492F" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="14.5" stroke-dashoffset="14.5"><animate attributeName="stroke-dashoffset" values="0;0;14.5;0;0;0" keyTimes="0.00000;0.37483;0.37500;0.44167;0.50000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<text x="408" y="784" font-size="27" fill="#20241F">小模型先猜，</text>
+<text x="408" y="814" font-size="27" fill="#20241F">大模型一次验</text>
+<rect x="36" y="852" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="868" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="889.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">05</text>
+<text x="342" y="892" font-size="20" fill="#6F6555" text-anchor="end">调度</text>
+<text x="60" y="934" font-size="30" fill="#20241F">连续批处理</text>
+<text x="60" y="958" font-size="20" fill="#6F6555">Continuous Batching</text>
+<text x="60" y="990" font-size="18" fill="#6F6555">GPU 批</text>
+<text x="64" y="1068" font-size="18" fill="#20241F">利用率 59% → 92%</text>
+<rect x="124" y="976" width="218" height="22" fill="#EEE7D9" rx="4"/>
+<rect x="124" y="976" width="47.96" height="22" fill="#2F6FD0" rx="3"/>
+<rect x="176.32" y="976" width="43.6" height="22" fill="#2C6E7A" rx="3"/>
+<rect x="224.28" y="976" width="21.8" height="22" fill="#6B4BB8" rx="3"/>
+<rect x="250.44" y="976" width="39.24" height="22" fill="#8DB0E5" rx="3"><animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0.00000;0.49983;0.50000;0.52083;0.62500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="250.44" y="976" width="39.24" height="22" fill="#B39A64" rx="3"/>
+<rect x="250.44" y="976" width="39.24" height="22" fill="#8A6410" rx="3"><animate attributeName="opacity" values="1;1;0;0;1;1;1" keyTimes="0.00000;0.49983;0.50000;0.52917;0.53958;0.62500;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<path d="M124 1042 L342 1042" fill="none" stroke="#EEE7D9" stroke-width="6" stroke-linecap="round"/>
+<path d="M124 1042 L342 1042" fill="none" stroke="#1F7A5A" stroke-width="6" stroke-linecap="round" stroke-dasharray="218" stroke-dashoffset="89.38"><animate attributeName="stroke-dashoffset" values="17.44;17.44;89.38;89.38;17.44;17.44;17.44" keyTimes="0.00000;0.49983;0.50000;0.52083;0.60417;0.62500;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<text x="60" y="1110" font-size="27" fill="#20241F">请求一走就补，</text>
+<text x="60" y="1140" font-size="27" fill="#20241F">GPU 不空等</text>
+<rect x="384" y="852" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="868" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="889.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">06</text>
+<text x="690" y="892" font-size="20" fill="#6F6555" text-anchor="end">压缩</text>
+<text x="408" y="934" font-size="30" fill="#20241F">量化</text>
+<text x="408" y="958" font-size="20" fill="#6F6555">INT4 Quantization</text>
+<text x="408" y="983" font-size="18" fill="#6F6555">16</text>
+<text x="408" y="1005" font-size="18" fill="#6F6555">8</text>
+<text x="408" y="1027" font-size="18" fill="#6F6555">4</text>
+<text x="408" y="1049" font-size="18" fill="#6F6555">2</text>
+<rect x="446" y="970" width="200" height="16" fill="#2F6FD0" rx="4"/>
+<g transform="translate(446 992)"><g><animateTransform attributeName="transform" type="scale" values="0.5 1;0.5 1;1 1;1 1;0.5 1;0.5 1;0.5 1" keyTimes="0.00000;0.62483;0.62500;0.63333;0.65833;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="200" height="16" fill="#2C6E7A" rx="3"/></g></g>
+<g transform="translate(446 1014)"><g><animateTransform attributeName="transform" type="scale" values="0.25 1;0.25 1;1 1;1 1;0.25 1;0.25 1;0.25 1" keyTimes="0.00000;0.62483;0.62500;0.66250;0.68750;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="200" height="16" fill="#1F7A5A" rx="3"/></g></g>
+<g transform="translate(446 1036)"><g><animateTransform attributeName="transform" type="scale" values="0.125 1;0.125 1;1 1;1 1;0.125 1;0.125 1;0.125 1" keyTimes="0.00000;0.62483;0.62500;0.69167;0.71667;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="200" height="16" fill="#8A6410" rx="3"/></g></g>
+<g transform="translate(626 1054)"><g><animateTransform attributeName="transform" type="translate" values="-154.75 0;-154.75 0;0 0;-94.85 0;-154.75 0;-154.75 0;-154.75 0" keyTimes="0.00000;0.62483;0.62500;0.67500;0.71667;0.75000;1.00000" dur="24s" repeatCount="indefinite"/><rect x="-27" y="0" width="54" height="24" fill="#F6E7D8" rx="11"/></g></g>
+<text x="646" y="1074" font-size="18" fill="#6F6555" text-anchor="end">14GB</text>
+<text x="546" y="1074" font-size="18" fill="#6F6555" text-anchor="end">7GB</text>
+<text x="496" y="1074" font-size="18" fill="#6F6555" text-anchor="end">3.5GB</text>
+<text x="408" y="1110" font-size="27" fill="#20241F">压到 4 位，</text>
+<text x="408" y="1140" font-size="27" fill="#20241F">显存 ÷ 4</text>
+<rect x="36" y="1178" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="60" y="1194" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="81" y="1215.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">07</text>
+<text x="342" y="1218" font-size="20" fill="#6F6555" text-anchor="end">架构</text>
+<text x="60" y="1260" font-size="30" fill="#20241F">GQA / MQA</text>
+<text x="60" y="1284" font-size="20" fill="#6F6555">Grouped-Query</text>
+<path d="M80 1310 L132.2 1378 L114.8 1310 L132.2 1378 L149.6 1310 L132.2 1378 L184.4 1310 L132.2 1378" fill="none" stroke="#6F6555" stroke-width="1.1" opacity="0.25"/>
+<path d="M80 1310 L132.2 1378 L114.8 1310 L132.2 1378 L149.6 1310 L132.2 1378 L184.4 1310 L132.2 1378" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-dasharray="537.9397" stroke-dashoffset="537.9397" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;0;537.9397;0;0;0" keyTimes="0.00000;0.74983;0.75000;0.82917;0.87500;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<path d="M219.2 1310 L271.4 1378 L254 1310 L271.4 1378 L288.8 1310 L271.4 1378 L323.6 1310 L271.4 1378" fill="none" stroke="#6F6555" stroke-width="1.1" opacity="0.25"/>
+<path d="M219.2 1310 L271.4 1378 L254 1310 L271.4 1378 L288.8 1310 L271.4 1378 L323.6 1310 L271.4 1378" fill="none" stroke="#2C6E7A" stroke-width="1.5" stroke-dasharray="537.9397" stroke-dashoffset="537.9397" opacity="0.7"><animate attributeName="stroke-dashoffset" values="0;0;537.9397;0;0;0" keyTimes="0.00000;0.74983;0.75000;0.82917;0.87500;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<circle cx="80" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="114.8" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="149.6" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="184.4" cy="1310" r="6" fill="#2F6FD0"/>
+<circle cx="219.2" cy="1310" r="6" fill="#2C6E7A"/>
+<circle cx="254" cy="1310" r="6" fill="#2C6E7A"/>
+<circle cx="288.8" cy="1310" r="6" fill="#2C6E7A"/>
+<circle cx="323.6" cy="1310" r="6" fill="#2C6E7A"/>
+<rect x="105.2" y="1378" width="54" height="24" fill="#2F6FD0" rx="5"/>
+<text x="132.2" y="1394" font-size="18" fill="#FFFFFF" font-weight="600" text-anchor="middle">KV</text>
+<rect x="244.4" y="1378" width="54" height="24" fill="#2C6E7A" rx="5"/>
+<text x="271.4" y="1394" font-size="18" fill="#FFFFFF" font-weight="600" text-anchor="middle">KV</text>
+<g><animate attributeName="opacity" values="0.35;0.35;0.35;1;0.35;0.9;0.35;0.35" keyTimes="0.00000;0.74983;0.75000;0.77917;0.80417;0.82917;0.87500;1.00000" dur="24s" repeatCount="indefinite"/><rect x="101.2" y="1374" width="62" height="32" fill="none" rx="7" stroke="#2F6FD0" stroke-width="2"/>
+<rect x="240.4" y="1374" width="62" height="32" fill="none" rx="7" stroke="#2C6E7A" stroke-width="2"/></g>
+<text x="60" y="1436" font-size="27" fill="#20241F">多 Q 头共用 KV，</text>
+<text x="60" y="1466" font-size="27" fill="#20241F">缓存成倍缩小</text>
+<rect x="384" y="1178" width="330" height="310" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="408" y="1194" width="42" height="28" rx="8" fill="#F6E7D8"/>
+<text x="429" y="1215.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">08</text>
+<text x="690" y="1218" font-size="20" fill="#6F6555" text-anchor="end">复用</text>
+<text x="408" y="1260" font-size="30" fill="#20241F">前缀缓存</text>
+<text x="408" y="1284" font-size="20" fill="#6F6555">Prefix Caching</text>
+<text x="408" y="1309" font-size="18" fill="#6F6555">1</text>
+<text x="408" y="1335" font-size="18" fill="#6F6555">2</text>
+<text x="408" y="1361" font-size="18" fill="#6F6555">3</text>
+<rect x="432" y="1296" width="128" height="68" fill="#598CD9" rx="3"><animate attributeName="opacity" values="0.55;0.55;0.25;1;0.6;0.55" keyTimes="0.00000;0.87483;0.87500;0.91250;0.93333;1.00000" dur="24s" repeatCount="indefinite"/></rect>
+<rect x="432" y="1296" width="127" height="16" rx="3" fill="#2F6FD0"/>
+<rect x="561" y="1296" width="127" height="16" rx="3" fill="#C8553D"/>
+<rect x="432" y="1322" width="126" height="16" rx="3" fill="#2F6FD0"/>
+<rect x="560" y="1322" width="80.64" height="16" rx="3" fill="#1F7A5A"/>
+<rect x="642.64" y="1322" width="45.36" height="16" rx="3" fill="#EEE7D9"/>
+<rect x="432" y="1348" width="126" height="16" rx="3" fill="#2F6FD0"/>
+<rect x="560" y="1348" width="50.4" height="16" rx="3" fill="#1F7A5A"/>
+<rect x="612.4" y="1348" width="75.6" height="16" rx="3" fill="#EEE7D9"/>
+<rect x="661" y="1296" width="2" height="16" fill="#FFFFFF"/>
+<rect x="662" y="1296" width="26" height="16" fill="#947DCC" rx="3"/>
+<g transform="translate(662 1296)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;0 1;0 1;1 1;1 1" keyTimes="0.00000;0.87483;0.87500;0.93542;0.94792;1.00000" dur="24s" repeatCount="indefinite"/><rect x="0" y="0" width="26" height="16" fill="#6B4BB8" rx="3"/></g></g>
+<path d="M568 1390 L573 1395 L581 1382" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18" stroke-dashoffset="18"><animate attributeName="stroke-dashoffset" values="0;0;18;0;0" keyTimes="0.00000;0.87483;0.87500;0.95625;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<rect x="590" y="1376" width="64" height="24" fill="#1F7A5A" rx="7"/>
+<text x="622" y="1393" font-size="18" fill="#FFFFFF" font-weight="600" text-anchor="middle">命中</text>
+<text x="408" y="1436" font-size="27" fill="#20241F">相同前缀只算一次，</text>
+<text x="408" y="1466" font-size="27" fill="#20241F">后续复用</text>
+<line x1="36" y1="1508" x2="714" y2="1508" stroke="#E7DFCF" stroke-width="1"/>
+<circle cx="36" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="1;0.22;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="58" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;1;0.22;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="80" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;1;0.22;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="102" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;1;0.22;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="124" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;1;0.22;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="146" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;1;0.22;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="168" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;1;0.22" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="190" cy="1524" r="4" fill="#C8553D" opacity="0.22"><animate attributeName="opacity" values="0.22;0.22;0.22;0.22;0.22;0.22;0.22;1" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<text x="714" y="1528" font-size="20" fill="#5F5A50" font-weight="500" text-anchor="end">示例数据 · 非实测</text>
+</svg></div>
+  </section>
+</div>
+<div class="summary">
+  <strong>grid8</strong> · 750×1575 · <code>grid8: 29.6 KB | elements 323 | anims 39 | cards 8/8 | click 0 | body@345 12.4px | PASS</code>
+</div>
+</body>
+</html>

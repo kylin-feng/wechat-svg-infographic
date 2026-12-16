@@ -1,0 +1,80 @@
+[
+  {
+    "where": "template-plan.md:386-398, 437-444, 529-546",
+    "problem": "Canvas.audit() 没有可填充 AuditSpec.expected、boxes、max_bottom 的入口；Canvas 只有 add(svg: str)，模板用 canvas.add(primitives.card(...)) 传字符串，卡片/槽位数量和几何无法进入审计，--strict 的 counts == expected 与 max_bottom < footer_y 无法判定",
+    "evidence": "第273行 canvas.add(primitives.card(...))；第538行 def add(self, svg: str)；第393-396行 AuditSpec 定义 expected/boxes/max_bottom；第440/444行审计使用它们；第529-546行 Canvas 无 card/expect/slot 方法；4.4-4.7 节没有 frame 调用",
+    "severity": "high"
+  },
+  {
+    "where": "wechat-svg-kit.ts:426; template-plan.md:249-254, 489-492",
+    "problem": "build 契约冲突：方案要求 build(data, canvas=None)，run_one 总是 mod.build(data, canvas=canvas)；但 builder 任务仍写 暴露 build(data)->str，按任务写出的七个模块会在统一生成器调用时 TypeError",
+    "evidence": "wechat-svg-kit.ts:426 原文为 暴露 build(data)->str；template-plan.md:249-254 给出 build(data, canvas: render.Canvas | None = None)；第490行为 svg = mod.build(data, canvas=canvas)",
+    "severity": "high"
+  },
+  {
+    "where": "wechat-svg-kit.ts:357-361; template-plan.md:219, 516-546",
+    "problem": "引擎文件分工冲突：引擎任务把画布、页眉、页脚、字幕、进度点、卡片外壳放在 layout.py，方案要求 Theme/Canvas 在 render.py；七个模板按方案导入 render.Canvas 会与引擎实际文件不一致",
+    "evidence": "wechat-svg-kit.ts:359 写 svgkit/layout.py：画布、页眉、页脚、字幕、进度点、卡片外壳；template-plan.md:219 写 render.py # Theme / Canvas；第529-546行 class Canvas 位于 3.9 render.py",
+    "severity": "high"
+  },
+  {
+    "where": "template-plan.md:731-743; demo/make_svg.py:250,256,267; demo/make_mindmap.py:119-120,133-134",
+    "problem": "迁移清单声称 demo 只有 8 处低于 18px，实际还有 16px、19px、24px、28px 文本不在清单；按清单迁移后 strict 审计仍会因 18/20/30 下限失败",
+    "evidence": "实跑 grep -o font-size=... demo/teaching_6.svg | sort | uniq -c 输出含 6 个 font-size=16、6 个 font-size=19、21 个 font-size=24；demo/make_svg.py:250 为 19px 编号、:256 为 16px 点击翻面、:267 为 24px 背面正文；demo/make_mindmap.py:119 为 16px 编号、:120 为 28px 分支标题、:133-134 为 19px 例子；清单只列 265/269/288/329 与 69/132/156/184",
+    "severity": "high"
+  },
+  {
+    "where": "template-plan.md:643, 64, 78",
+    "problem": "compare4 卡片 x=34/384、宽 332，左右边缘为 34/716，超出 2.1 声明的安全区 36..714；两卡加 18 间距共 682，大于可用宽 678",
+    "evidence": "第643行写 x=34 / 384；第64行写 x ∈ [36, 714]；第78行写 332×510；实跑算术输出 compare4 left/right: 366 716、safe span: 678、two cards + gap: 682",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:341, 667, 680",
+    "problem": "check_glyphs 的允许字符未包含 ASCII 字母、数字、=、-、~、_、括号，但 compare4 示例公式使用 L = -Σ log πθ(y_t) 和 y ~ 老师轨迹，按该白名单实现会拒绝自己的数据",
+    "evidence": "第341行允许集只列 CJK 与 Σ π θ α β γ μ σ λ ∇ ≈ → × ≤ ≥ ↑ ↓；第667行两条公式；第680行只说明禁止 Unicode 下标与 ℒ",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:307-308, 323, 619",
+    "problem": "seg_bar 只收 segments: list[tuple[float, str]]，没有 theme/palette 参数；page_bars 的默认 segments 用 a/track 非 hex token，省略 visual_data 时无法解析颜色；swimlane 的 bars 也没有颜色入口",
+    "evidence": "第307-308行 seg_bar 签名；第619行 page_bars 默认值 [[3,\"a\"],[2,\"a\"],[1,\"a\"],[2,\"track\"]]；第323行 swimlane 参数只有 rows/row_h/gap/head_w/head_size，无 palette",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:325, 746",
+    "problem": "icon_animated 只定义 6 个 demo 图标 grid/timeline/motion/tap/shield/phone，但 grid6 使用 6 个局部图标 target/slope/rate/batch/momentum/converge 并要求带呼吸/位移的版本用 icon_animated；局部图标没有对应 helper",
+    "evidence": "第325行写明 icon_animated 为 6 个 demo 图标的动画版；第746行列出了 target/slope/rate/batch/momentum/converge 六个局部图标",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:846, 850, 967, 994-997; 327-331, 529-549",
+    "problem": "grow()、slide_knob、pulse、caption_block、frame_track、click_panel 被模板段落和复用矩阵要求使用，但 3.3/3.9 只定义 anim_dash、grow_bar、Canvas.frame、Canvas.click、Canvas.footer；七套模板会各自实现不同名字和语义的 helper",
+    "evidence": "第846/850行 steps 用 grow() 与 slide_knob；第967行 before_after 用 grow；第994-997行复用矩阵列 caption_block/frame_track/click_panel；第327-331行只有 anim_*；第529-549行 Canvas 没有这些同名方法",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:339-340, 667-673",
+    "problem": "dot_lattice 只有 tone 描边色和 hot 半径，无法表达 compare4 注释的 粗边=老师写过、×失败、绿圈成功；同时 legend 的 key 是 push/pull/flat，节点 tone 是 ok/fail/flat，palette[tone] 无法直接对齐图例",
+    "evidence": "第339-340行写 tone 决定描边颜色、hot 决定半径；第667-673行图例为 push/pull/flat、注释含粗边/×/绿圈；第678行要求 ok/fail/hot 数与 JSON 一致",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:552, 844, 1031",
+    "problem": "Canvas.footer 记录 2×3 每格矩形，steps 只有 5 条 captions、第 6 格留空；验收要求 讲稿格数 = captions 长度，空位被记录会得到 6 格对 5 条",
+    "evidence": "第552行写 记录每格矩形；第844行写 5 条字幕用 2×3 讲稿块排布，第 6 格留空；第1031行写 讲稿格数 = captions 长度",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:1022-1031, 473, 489-492",
+    "problem": "6.2.1/6.2.2 的验收命令没有 --strict，但 6.2.3/6.2.4 要求 --strict 摘要和审计行；run_one 代码又无条件调用 check_audit，与 3.6 的 --strict 打开审计 不一致，审计触发条件不可判定",
+    "evidence": "第1023/1026行命令没有 --strict；第1029/1031行要求 --strict 摘要与审计行；第473行写 --strict 打开审计；第491行无条件调用 validate.check_audit",
+    "severity": "medium"
+  },
+  {
+    "where": "template-plan.md:242, 299-323",
+    "problem": "3.1 规定 primitives 不 import layout/render/validate，但 3.3 的 card、dot_lattice、lattice_links、node_fan、mini_line、swimlane 签名使用 Box；不导入 Box 会在函数定义时报 NameError，导入又违反依赖规则",
+    "evidence": "第242行依赖规则；第299/310/312/315/317/322行使用 Box 注解；Box 定义在第350-357行 layout.py",
+    "severity": "medium"
+  }
+]

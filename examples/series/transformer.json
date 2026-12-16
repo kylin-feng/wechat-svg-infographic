@@ -1,0 +1,311 @@
+{
+  "kicker": "TRANSFORMER/08",
+  "title": "Transformer 的 8 个部件",
+  "subtitle": "从输入到输出 · 逐格一句直觉",
+  "sample_data": true,
+  "cards": [
+    {
+      "no": "01",
+      "title": "词嵌入",
+      "en": "Token Embedding",
+      "tag": "输入",
+      "visual": "swimlane",
+      "visual_data": {
+        "rows": [
+          {
+            "label": "词",
+            "bars": [
+              [
+                0,
+                0.2
+              ],
+              [
+                0.26,
+                0.2
+              ],
+              [
+                0.52,
+                0.2
+              ],
+              [
+                0.78,
+                0.2
+              ]
+            ],
+            "color": "soft"
+          },
+          {
+            "label": "向量",
+            "bars": [
+              [
+                0,
+                0.2
+              ],
+              [
+                0.26,
+                0.2
+              ],
+              [
+                0.52,
+                0.2
+              ],
+              [
+                0.78,
+                0.2
+              ]
+            ],
+            "color": "blue"
+          }
+        ]
+      },
+      "takeaway": [
+        "查表把词变向量，",
+        "同词同向量"
+      ]
+    },
+    {
+      "no": "02",
+      "title": "位置编码",
+      "en": "Positional Encoding",
+      "tag": "顺序",
+      "visual": "swimlane",
+      "visual_data": {
+        "rows": [
+          {
+            "label": "词",
+            "bars": [
+              [
+                0,
+                0.24
+              ],
+              [
+                0.34,
+                0.24
+              ],
+              [
+                0.68,
+                0.24
+              ]
+            ],
+            "color": "soft"
+          },
+          {
+            "label": "位置",
+            "bars": [
+              [
+                0,
+                0.1
+              ],
+              [
+                0.34,
+                0.16
+              ],
+              [
+                0.68,
+                0.22
+              ]
+            ],
+            "color": "accent"
+          }
+        ]
+      },
+      "takeaway": [
+        "把位置注入表示，",
+        "知道谁前谁后"
+      ]
+    },
+    {
+      "no": "03",
+      "title": "多头注意力",
+      "en": "Multi-Head Attention",
+      "tag": "上下文",
+      "visual": "node_fan",
+      "visual_data": {
+        "heads": 3,
+        "kv": 3
+      },
+      "takeaway": [
+        "每头独立 K/V，",
+        "并行看不同关系"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "残差与归一化",
+      "en": "Add & Norm",
+      "tag": "稳定",
+      "visual": "swimlane",
+      "visual_data": {
+        "rows": [
+          {
+            "label": "相加",
+            "bars": [
+              [
+                0,
+                0.42
+              ],
+              [
+                0.5,
+                0.38
+              ]
+            ],
+            "color": "blue"
+          },
+          {
+            "label": "归一",
+            "bars": [
+              [
+                0,
+                0.55
+              ]
+            ],
+            "color": "green"
+          }
+        ]
+      },
+      "takeaway": [
+        "先加残差再归一",
+        "训练更稳"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "前馈网络",
+      "en": "Feed Forward",
+      "tag": "非线性",
+      "visual": "swimlane",
+      "visual_data": {
+        "rows": [
+          {
+            "label": "输入",
+            "bars": [
+              [
+                0,
+                0.2
+              ],
+              [
+                0.26,
+                0.2
+              ],
+              [
+                0.52,
+                0.2
+              ],
+              [
+                0.78,
+                0.2
+              ]
+            ],
+            "color": "soft"
+          },
+          {
+            "label": "输出",
+            "bars": [
+              [
+                0,
+                0.2
+              ],
+              [
+                0.26,
+                0.2
+              ],
+              [
+                0.52,
+                0.2
+              ],
+              [
+                0.78,
+                0.2
+              ]
+            ],
+            "color": "blue"
+          }
+        ]
+      },
+      "takeaway": [
+        "逐位置过一层",
+        "中间加非线性"
+      ]
+    },
+    {
+      "no": "06",
+      "title": "残差旁路",
+      "en": "Residual",
+      "tag": "梯度",
+      "visual": "swimlane",
+      "visual_data": {
+        "rows": [
+          {
+            "label": "主路",
+            "bars": [
+              [
+                0,
+                0.26
+              ],
+              [
+                0.34,
+                0.26
+              ],
+              [
+                0.68,
+                0.26
+              ]
+            ],
+            "color": "blue"
+          },
+          {
+            "label": "旁路",
+            "bars": [
+              [
+                0,
+                0.94
+              ]
+            ],
+            "color": "accent"
+          }
+        ]
+      },
+      "takeaway": [
+        "留条直连通路，",
+        "梯度一路回传"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "分数变概率",
+      "en": "Softmax",
+      "tag": "概率",
+      "visual": "precision_cols",
+      "visual_data": {
+        "bars": [
+          0.5,
+          0.3,
+          0.2
+        ]
+      },
+      "takeaway": [
+        "分数压成概率",
+        "拉大差距再采样"
+      ]
+    },
+    {
+      "no": "08",
+      "title": "输出头",
+      "en": "Output Head",
+      "tag": "输出",
+      "visual": "precision_cols",
+      "visual_data": {
+        "bars": [
+          0.5,
+          0.27,
+          0.15,
+          0.08
+        ]
+      },
+      "takeaway": [
+        "预测下一个 token，",
+        "给出词表分布"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1200" viewBox="0 0 750 1200" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>一次训练迭代的 5 个步骤</title>
+<rect x="0" y="0" width="750" height="1200" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1170" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1170" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">TRAIN STEP / 05</text>
+<text x="36" y="124" font-size="42" fill="#20241F" font-weight="700">一次训练迭代的 5 个步骤</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">点步骤看产出 · 24 秒走一轮</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">05</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 170;0 170;0 340;0 340;0 510;0 510;0 680;0 680;0 680" keyTimes="0.00000;0.19980;0.20000;0.39980;0.40000;0.59980;0.60000;0.79980;0.80000;0.99980;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="98" y="190" width="622" height="172" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="98" y="190" width="622" height="172" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<line x1="64" y1="180" x2="64" y2="956" stroke="#E7DFCF" stroke-width="3" stroke-linecap="round"/>
+<path d="M64 180 L64 956" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round" stroke-dasharray="776" stroke-dashoffset="680"><animate attributeName="stroke-dashoffset" values="680;680;510;510;340;340;170;170;0;0" keyTimes="0.00000;0.16400;0.20000;0.36400;0.40000;0.56400;0.60000;0.76400;0.80000;1.00000" dur="24s" repeatCount="indefinite"/></path>
+<line x1="92.5" y1="276" x2="92.5" y2="956" stroke="#E7DFCF" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+<path d="M92.5 956 L60 956 Q44 956 44 940 L44 292 Q44 276 60 276 L88 276" fill="none" stroke="#C8553D" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 8" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="0;-12" dur="1.5s" repeatCount="indefinite"/></path>
+<line x1="81" y1="276" x2="96" y2="276" stroke="#C8553D" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M96 270 L103 276 L96 282 Z" fill="#C8553D"/>
+<circle cx="64" cy="276" r="20" fill="#F6E7D8" opacity="0"><animate attributeName="opacity" values="0.9;0;0" keyTimes="0.00000;0.19980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="276" r="23" fill="none" stroke="#C8553D" stroke-width="2.5" opacity="0.14"><animate attributeName="opacity" values="1;0.14;0.14" keyTimes="0.00000;0.19980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="276" r="17" fill="#C8553D"/>
+<text x="64" y="283.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">1</text>
+<circle cx="64" cy="446" r="20" fill="#F6E7D8" opacity="0"><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0.00000;0.20000;0.39980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="446" r="23" fill="none" stroke="#C8553D" stroke-width="2.5" opacity="0.14"><animate attributeName="opacity" values="0.14;1;0.14;0.14" keyTimes="0.00000;0.20000;0.39980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="446" r="17" fill="#C8553D"/>
+<text x="64" y="453.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">2</text>
+<circle cx="64" cy="616" r="20" fill="#F6E7D8" opacity="0"><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0.00000;0.40000;0.59980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="616" r="23" fill="none" stroke="#C8553D" stroke-width="2.5" opacity="0.14"><animate attributeName="opacity" values="0.14;1;0.14;0.14" keyTimes="0.00000;0.40000;0.59980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="616" r="17" fill="#C8553D"/>
+<text x="64" y="623.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">3</text>
+<circle cx="64" cy="786" r="20" fill="#F6E7D8" opacity="0"><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0.00000;0.60000;0.79980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="786" r="23" fill="none" stroke="#C8553D" stroke-width="2.5" opacity="0.14"><animate attributeName="opacity" values="0.14;1;0.14;0.14" keyTimes="0.00000;0.60000;0.79980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="786" r="17" fill="#C8553D"/>
+<text x="64" y="793.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">4</text>
+<circle cx="64" cy="956" r="20" fill="#F6E7D8" opacity="0"><animate attributeName="opacity" values="0;0.9;0" keyTimes="0.00000;0.80000;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="956" r="23" fill="none" stroke="#C8553D" stroke-width="2.5" opacity="0.14"><animate attributeName="opacity" values="0.14;1;0.14" keyTimes="0.00000;0.80000;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="64" cy="956" r="17" fill="#C8553D"/>
+<text x="64" y="963.2" font-size="20" fill="#FFF9EE" font-weight="600" text-anchor="middle">5</text>
+<rect x="104" y="196" width="610" height="160" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="104" y="256" width="4" height="40" fill="#C8553D" rx="2" opacity="0.16"><animate attributeName="opacity" values="1;0.16;0.16" keyTimes="0.00000;0.19980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<text x="126" y="244" font-size="30" fill="#20241F" font-weight="600">采样 batch</text>
+<text x="126" y="284" font-size="27" fill="#5F5A50">从数据里取一批样本，</text>
+<text x="126" y="314" font-size="27" fill="#5F5A50">决定这一步看什么</text>
+<text x="126" y="340" font-size="18" fill="#6F6555" font-weight="500">点击看产出</text>
+<g transform="translate(624 220)" opacity="0.26"><animate attributeName="opacity" values="1;0.26;0.26" keyTimes="0.00000;0.19980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><rect x="0" y="0" width="68" height="30" fill="#F6E7D8" rx="9"/><rect x="23" y="7" width="8" height="8" fill="#C8553D" rx="1.5"/><rect x="35" y="7" width="8" height="8" fill="#C8553D" rx="1.5"/><rect x="23" y="19" width="8" height="8" fill="#C8553D" rx="1.5"/><rect x="35" y="19" width="8" height="8" fill="#C8553D" rx="1.5"/></g>
+<g transform="translate(104 196)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="40" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">产出</text>
+<text x="22" y="78" font-size="27" fill="#FFF9EE">一个 batch 的张量；</text>
+<text x="22" y="108" font-size="27" fill="#FFF9EE">形状与显存占用</text>
+</g>
+</g>
+<rect x="104" y="366" width="610" height="160" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="104" y="426" width="4" height="40" fill="#C8553D" rx="2" opacity="0.16"><animate attributeName="opacity" values="0.16;1;0.16;0.16" keyTimes="0.00000;0.20000;0.39980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<text x="126" y="414" font-size="30" fill="#20241F" font-weight="600">前向传播</text>
+<text x="126" y="454" font-size="27" fill="#5F5A50">输入过一遍网络，</text>
+<text x="126" y="484" font-size="27" fill="#5F5A50">得到每个位置的预测</text>
+<text x="126" y="510" font-size="18" fill="#6F6555" font-weight="500">点击看产出</text>
+<g transform="translate(624 390)" opacity="0.26"><animate attributeName="opacity" values="0.26;1;0.26;0.26" keyTimes="0.00000;0.20000;0.39980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><rect x="0" y="0" width="68" height="30" fill="#F6E7D8" rx="9"/><rect x="23" y="15" width="5" height="9" fill="#C8553D" rx="1.5"/><rect x="31" y="9" width="5" height="15" fill="#C8553D" rx="1.5"/><rect x="39" y="12" width="5" height="12" fill="#C8553D" rx="1.5"/></g>
+<g transform="translate(104 366)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="40" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">产出</text>
+<text x="22" y="78" font-size="27" fill="#FFF9EE">每个位置的预测分布；</text>
+<text x="22" y="108" font-size="27" fill="#FFF9EE">形状是 batch×seq×词表</text>
+</g>
+</g>
+<rect x="104" y="536" width="610" height="160" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="104" y="596" width="4" height="40" fill="#C8553D" rx="2" opacity="0.16"><animate attributeName="opacity" values="0.16;1;0.16;0.16" keyTimes="0.00000;0.40000;0.59980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<text x="126" y="584" font-size="30" fill="#20241F" font-weight="600">计算损失</text>
+<text x="126" y="624" font-size="27" fill="#5F5A50">拿预测和标签比，</text>
+<text x="126" y="654" font-size="27" fill="#5F5A50">算出一个标量损失</text>
+<text x="126" y="680" font-size="18" fill="#6F6555" font-weight="500">点击看产出</text>
+<g transform="translate(624 560)" opacity="0.26"><animate attributeName="opacity" values="0.26;1;0.26;0.26" keyTimes="0.00000;0.40000;0.59980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><rect x="0" y="0" width="68" height="30" fill="#F6E7D8" rx="9"/><circle cx="33" cy="15" r="8" fill="none" stroke="#C8553D" stroke-width="2.5"/><circle cx="33" cy="15" r="3" fill="#C8553D"/></g>
+<g transform="translate(104 536)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="40" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">产出</text>
+<text x="22" y="78" font-size="27" fill="#FFF9EE">一个标量损失值；</text>
+<text x="22" y="108" font-size="27" fill="#FFF9EE">反向传播的起点</text>
+</g>
+</g>
+<rect x="104" y="706" width="610" height="160" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="104" y="766" width="4" height="40" fill="#C8553D" rx="2" opacity="0.16"><animate attributeName="opacity" values="0.16;1;0.16;0.16" keyTimes="0.00000;0.60000;0.79980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<text x="126" y="754" font-size="30" fill="#20241F" font-weight="600">反向传播</text>
+<text x="126" y="794" font-size="27" fill="#5F5A50">从损失往回求梯度，</text>
+<text x="126" y="824" font-size="27" fill="#5F5A50">每个参数都有份</text>
+<text x="126" y="850" font-size="18" fill="#6F6555" font-weight="500">点击看产出</text>
+<g transform="translate(624 730)" opacity="0.26"><animate attributeName="opacity" values="0.26;1;0.26;0.26" keyTimes="0.00000;0.60000;0.79980;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><rect x="0" y="0" width="68" height="30" fill="#F6E7D8" rx="9"/><rect x="23" y="9" width="22" height="3.5" fill="#C8553D" rx="1.5"/><rect x="23" y="14.5" width="16" height="3.5" fill="#C8553D" rx="1.5"/><rect x="23" y="20" width="10" height="3.5" fill="#C8553D" rx="1.5"/></g>
+<g transform="translate(104 706)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="40" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">产出</text>
+<text x="22" y="78" font-size="27" fill="#FFF9EE">每个参数的梯度；</text>
+<text x="22" y="108" font-size="27" fill="#FFF9EE">形状与参数一致</text>
+</g>
+</g>
+<rect x="104" y="876" width="610" height="160" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="104" y="936" width="4" height="40" fill="#C8553D" rx="2" opacity="0.16"><animate attributeName="opacity" values="0.16;1;0.16" keyTimes="0.00000;0.80000;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/></rect>
+<text x="126" y="924" font-size="30" fill="#20241F" font-weight="600">更新参数</text>
+<text x="126" y="964" font-size="27" fill="#5F5A50">按梯度改一遍权重，</text>
+<text x="126" y="994" font-size="27" fill="#5F5A50">学习率决定步长</text>
+<text x="126" y="1020" font-size="18" fill="#6F6555" font-weight="500">点击看产出</text>
+<g transform="translate(624 900)" opacity="0.26"><animate attributeName="opacity" values="0.26;1;0.26" keyTimes="0.00000;0.80000;1.00000" dur="24s" repeatCount="indefinite" calcMode="discrete"/><rect x="0" y="0" width="68" height="30" fill="#F6E7D8" rx="9"/><path d="M23 15 L31 23 L46 7" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(104 876)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="610" height="160" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<text x="22" y="40" font-size="18" fill="#FFF9EE" font-weight="600" letter-spacing="2">产出</text>
+<text x="22" y="78" font-size="27" fill="#FFF9EE">更新后的参数；</text>
+<text x="22" y="108" font-size="27" fill="#FFF9EE">下一轮迭代继续</text>
+</g>
+</g>
+<g transform="translate(92.5 276)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 170;0 170;0 340;0 340;0 510;0 510;0 680;0 680" keyTimes="0.00000;0.16400;0.20000;0.36400;0.40000;0.56400;0.60000;0.76400;0.80000;1.00000" dur="24s" repeatCount="indefinite"/><circle cx="0" cy="0" r="7" fill="#C8553D" opacity="0.14"/><rect x="-4.5" y="-4.5" width="9" height="9" fill="#C8553D" rx="1.6" stroke="#FFF9EE" stroke-width="1.2"/><circle cx="0" cy="0" r="1.6" fill="#FFF9EE"/></g></g>
+<line x1="36" y1="1052" x2="714" y2="1052" stroke="#E7DFCF" stroke-width="1"/>
+<text x="36" y="1074" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="2">当前讲解</text>
+<text x="36" y="1096" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="1;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000" dur="24s" repeatCount="indefinite" calcMode="discrete"/>先有数据</text>
+<text x="387" y="1096" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;1;0.72;0.72;0.72" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000" dur="24s" repeatCount="indefinite" calcMode="discrete"/>前向算预测</text>
+<text x="36" y="1118" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000" dur="24s" repeatCount="indefinite" calcMode="discrete"/>损失给方向</text>
+<text x="387" y="1118" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;1;0.72" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000" dur="24s" repeatCount="indefinite" calcMode="discrete"/>反向出梯度</text>
+<text x="36" y="1140" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;1" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000" dur="24s" repeatCount="indefinite" calcMode="discrete"/>更新完才算一步</text>
+<line x1="36" y1="1170" x2="714" y2="1170" stroke="#EEE7D9" stroke-width="1"/>
+</svg>

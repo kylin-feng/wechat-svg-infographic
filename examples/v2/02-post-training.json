@@ -1,0 +1,92 @@
+{
+  "kicker": "POST-TRAIN / 04",
+  "title": "四种后训练方法对比",
+  "subtitle": "SFT、离线蒸馏、OPD、GRPO · 示例数据",
+  "sample_data": true,
+  "cards": [
+    {
+      "label": "SFT",
+      "color": "blue",
+      "formula": ["L = -Σ log πθ(y_t)", "y ~ 人工示范"],
+      "legend": [
+        {"k": "ok", "text": "推高"},
+        {"k": "fail", "text": "压低"},
+        {"k": "flat", "text": "几乎没推"}
+      ],
+      "success": 66,
+      "lattice": {
+        "cols": 5,
+        "rows": 4,
+        "ok": [[4, 1], [4, 2]],
+        "fail": [[2, 1]],
+        "hot": [[3, 2]]
+      },
+      "trajectory": [[1, 3], [2, 3], [3, 3], [3, 2], [4, 2]],
+      "chart": {"points": [0.04, 0.1, 0.66, 0.71], "xmax": 60, "ref": 1.0},
+      "note": "轨迹=学生路径 · 边色=结果"
+    },
+    {
+      "label": "离线蒸馏",
+      "color": "purple",
+      "formula": ["L = Σ KL(π_T || πθ)", "y ~ π_T（老师轨迹）"],
+      "legend": [
+        {"k": "ok", "text": "推高"},
+        {"k": "fail", "text": "压低"},
+        {"k": "flat", "text": "几乎没推"}
+      ],
+      "success": 67,
+      "lattice": {
+        "cols": 5,
+        "rows": 4,
+        "ok": [[4, 0], [4, 1], [4, 2]],
+        "fail": [[2, 2]],
+        "hot": [[3, 1]]
+      },
+      "trajectory": [[1, 2], [2, 2], [2, 1], [3, 1], [4, 1]],
+      "chart": {"points": [0.03, 0.09, 0.67, 0.72], "xmax": 60, "ref": 1.0},
+      "note": "轨迹=学生路径 · 边色=结果"
+    },
+    {
+      "label": "OPD",
+      "color": "red",
+      "formula": ["L = Σ KL(πθ || π_T)", "y ~ πθ（学生轨迹）"],
+      "legend": [
+        {"k": "ok", "text": "推高"},
+        {"k": "fail", "text": "压低"},
+        {"k": "flat", "text": "几乎没推"}
+      ],
+      "success": 89,
+      "lattice": {
+        "cols": 5,
+        "rows": 4,
+        "ok": [[3, 0], [4, 0], [4, 1], [4, 2], [4, 3]],
+        "fail": [[1, 1], [2, 2]],
+        "hot": [[3, 2], [3, 3]]
+      },
+      "trajectory": [[1, 3], [2, 3], [3, 3], [4, 3], [4, 2]],
+      "chart": {"points": [0.05, 0.38, 0.89, 0.89], "xmax": 60, "ref": 1.0},
+      "note": "轨迹=学生路径 · 边色=结果"
+    },
+    {
+      "label": "GRPO",
+      "color": "teal",
+      "formula": ["L = -Σ A_i log πθ(y)", "y_i ~ πθ（学生轨迹）"],
+      "legend": [
+        {"k": "ok", "text": "推高"},
+        {"k": "fail", "text": "压低"},
+        {"k": "flat", "text": "几乎没推"}
+      ],
+      "success": 66,
+      "lattice": {
+        "cols": 5,
+        "rows": 4,
+        "ok": [[4, 0], [4, 1], [4, 2], [4, 3]],
+        "fail": [[1, 2], [2, 1], [2, 3]],
+        "hot": [[3, 1], [3, 2]]
+      },
+      "trajectory": [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0]],
+      "chart": {"points": [0.02, 0.12, 0.66, 0.66], "xmax": 60, "ref": 1.0},
+      "note": "轨迹=学生路径 · 边色=结果"
+    }
+  ]
+}

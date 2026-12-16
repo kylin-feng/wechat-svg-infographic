@@ -1,0 +1,80 @@
+{
+  "kicker": "INFER / 08",
+  "title": "大模型推理加速的 8 个技巧",
+  "subtitle": "vLLM 等框架的常见招式",
+  "sample_data": true,
+  "cards": [
+    {
+      "no": "01",
+      "title": "KV 缓存",
+      "en": "KV Cache",
+      "tag": "显存",
+      "visual": "token_bar",
+      "visual_data": {"kind": "kv", "total": 12, "cached": 7},
+      "takeaway": ["缓存 K/V，", "只算新 token"]
+    },
+    {
+      "no": "02",
+      "title": "分页注意力",
+      "en": "PagedAttention",
+      "tag": "显存",
+      "visual": "page_bars",
+      "visual_data": {"kind": "paged"},
+      "takeaway": ["KV 按块分配，", "像分页"]
+    },
+    {
+      "no": "03",
+      "title": "分块注意力",
+      "en": "FlashAttention",
+      "tag": "算子",
+      "visual": "matrix_tiles",
+      "visual_data": {"kind": "flash"},
+      "takeaway": ["分块在片上算，", "不写回显存"]
+    },
+    {
+      "no": "04",
+      "title": "投机解码",
+      "en": "Speculative Decoding",
+      "tag": "解码",
+      "visual": "verify_dots",
+      "visual_data": {"kind": "spec", "total": 4, "ok": 3},
+      "takeaway": ["小模型先猜，", "大模型一次验"]
+    },
+    {
+      "no": "05",
+      "title": "连续批处理",
+      "en": "Continuous Batching",
+      "tag": "调度",
+      "visual": "swimlane",
+      "visual_data": {"kind": "batching", "util_from": 59, "util_to": 92},
+      "takeaway": ["请求一走就补，", "GPU 不空等"]
+    },
+    {
+      "no": "06",
+      "title": "量化",
+      "en": "INT4 Quantization",
+      "tag": "压缩",
+      "visual": "precision_cols",
+      "visual_data": {"kind": "quant", "bits": [16, 8, 4, 2]},
+      "takeaway": ["压到 4 位，", "显存 ÷ 4"]
+    },
+    {
+      "no": "07",
+      "title": "GQA / MQA",
+      "en": "Grouped-Query",
+      "tag": "架构",
+      "visual": "node_fan",
+      "visual_data": {"kind": "gqa", "heads": 8, "kv": 2},
+      "takeaway": ["多 Q 头共用 KV，", "缓存成倍缩小"]
+    },
+    {
+      "no": "08",
+      "title": "前缀缓存",
+      "en": "Prefix Caching",
+      "tag": "复用",
+      "visual": "prefix_stack",
+      "visual_data": {"kind": "prefix"},
+      "takeaway": ["相同前缀只算一次，", "后续复用"]
+    }
+  ]
+}

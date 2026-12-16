@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;max-width:750px;margin:0 auto;">
+<title>梯度下降的 6 个关键点</title>
+<rect x="0" y="0" width="750" height="1334" fill="#F6F2E9"/>
+<line x1="36" y1="30" x2="714" y2="30" stroke="#E7DFCF" stroke-width="1"/>
+<line x1="18" y1="30" x2="18" y2="1304" stroke="#EEE7D9" stroke-width="1"/>
+<line x1="732" y1="30" x2="732" y2="1304" stroke="#EEE7D9" stroke-width="1"/>
+<text x="36" y="66" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="3">TEACHING CARD / 06</text>
+<text x="36" y="124" font-size="44" fill="#20241F" font-weight="700">梯度下降的 6 个关键点</text>
+<text x="36" y="160" font-size="22" fill="#5F5A50">点方格翻面 · 每 4 秒高亮下一格</text>
+<text x="714" y="124" font-size="100" fill="#E7DFCF" font-weight="700" text-anchor="end">06</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;348 0;348 0;0 324;0 324;348 324;348 324;0 648;0 648;348 648;348 648;348 648" keyTimes="0.00000;0.13667;0.16667;0.30333;0.33333;0.47000;0.50000;0.63667;0.66667;0.80333;0.83333;0.97000;1.00000" dur="24s" repeatCount="indefinite"/>
+<rect x="30" y="190" width="342" height="318" rx="24" fill="none" stroke="#C8553D" stroke-width="9" opacity="0.14"/>
+<rect x="30" y="190" width="342" height="318" rx="24" fill="none" stroke="#C8553D" stroke-width="2.5"/>
+</g>
+<rect x="36" y="196" width="330" height="306" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="58" y="218" width="42" height="32" rx="8" fill="#F6E7D8"/>
+<text x="79" y="241.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">01</text>
+<g transform="translate(276 212)"><g><g><path d="M32 4 L56 12 V30 C56 44 45 54 32 60 C19 54 8 44 8 30 V12 Z" fill="none" stroke="#20241F" stroke-width="3" stroke-linejoin="round"/><path d="M20 32 L29 41 L45 23" fill="none" stroke="#C8553D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M20 32 L29 41 L45 23" fill="none" stroke="#C8553D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40" stroke-dashoffset="40"><animate attributeName="stroke-dashoffset" values="0;0;0;40;0" keyTimes="0;0.6;0.8;0.85;1" dur="3s" repeatCount="indefinite"/></path><animate attributeName="opacity" values="1;0.72;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></g></g>
+<text x="60" y="322" font-size="36" fill="#20241F" font-weight="700">损失函数</text>
+<text x="60" y="382" font-size="27" fill="#20241F">衡量偏离多少，</text>
+<text x="60" y="416" font-size="27" fill="#20241F">训练把它压小</text>
+<rect x="384" y="196" width="330" height="306" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="406" y="218" width="42" height="32" rx="8" fill="#F6E7D8"/>
+<text x="427" y="241.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">02</text>
+<g transform="translate(624 212)"><g><g><circle cx="16" cy="32" r="9" fill="#C8553D" opacity="0.18"/><circle cx="16" cy="32" r="9" fill="#C8553D"/><g stroke="#20241F" stroke-width="3" stroke-linecap="round"><line x1="32" y1="20" x2="58" y2="20"/><line x1="32" y1="32" x2="60" y2="32"/><line x1="32" y1="44" x2="52" y2="44"/></g></g><circle cx="16" cy="32" r="9" fill="#C8553D"><animateTransform attributeName="transform" type="translate" values="0 0;8 0;0 0" dur="2.4s" repeatCount="indefinite"/></circle><animate attributeName="opacity" values="0.72;1;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></g></g>
+<text x="408" y="322" font-size="36" fill="#20241F" font-weight="700">梯度</text>
+<text x="408" y="382" font-size="27" fill="#20241F">指向最陡方向，</text>
+<text x="408" y="416" font-size="27" fill="#20241F">决定往哪走</text>
+<rect x="36" y="520" width="330" height="306" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="58" y="542" width="42" height="32" rx="8" fill="#F6E7D8"/>
+<text x="79" y="565.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">03</text>
+<g transform="translate(276 536)"><g><g><rect x="6" y="6" width="40" height="52" rx="8" fill="none" stroke="#20241F" stroke-width="3"/><circle cx="26" cy="32" r="7" fill="#C8553D"/><circle cx="26" cy="32" r="12" fill="none" stroke="#C8553D" stroke-width="2" opacity="0.35"/><path d="M42 42 L58 49 L51 51 L55 59 L51 61 L47 53 L43 57 Z" fill="#20241F"/></g><g transform="translate(26 32)"><g><animateTransform attributeName="transform" type="scale" values="1;2.4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="2s" repeatCount="indefinite"/><circle cx="0" cy="0" r="7" fill="none" stroke="#C8553D" stroke-width="2"/></g></g><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></g></g>
+<text x="60" y="646" font-size="36" fill="#20241F" font-weight="700">学习率</text>
+<text x="60" y="706" font-size="27" fill="#20241F">步子太大震荡，</text>
+<text x="60" y="740" font-size="27" fill="#20241F">太小走不动</text>
+<rect x="384" y="520" width="330" height="306" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="406" y="542" width="42" height="32" rx="8" fill="#F6E7D8"/>
+<text x="427" y="565.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">04</text>
+<g transform="translate(624 536)"><g><g fill="none" stroke="#20241F" stroke-width="3" stroke-linejoin="round"><rect x="4" y="4" width="24" height="24" rx="6"/><rect x="36" y="4" width="24" height="24" rx="6"/><rect x="4" y="36" width="24" height="24" rx="6"/><rect x="36" y="36" width="24" height="24" rx="6" fill="#C8553D" stroke="#C8553D"/></g><rect x="36" y="36" width="24" height="24" rx="6" fill="#C8553D" stroke="#C8553D"><animate attributeName="opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="0.72;0.72;0.72;1;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></g></g>
+<text x="408" y="646" font-size="36" fill="#20241F" font-weight="700">批次</text>
+<text x="408" y="706" font-size="27" fill="#20241F">小批噪声大，</text>
+<text x="408" y="740" font-size="27" fill="#20241F">大批更稳定</text>
+<rect x="36" y="844" width="330" height="306" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="58" y="866" width="42" height="32" rx="8" fill="#F6E7D8"/>
+<text x="79" y="889.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">05</text>
+<g transform="translate(276 860)"><g><g><line x1="4" y1="34" x2="60" y2="34" stroke="#20241F" stroke-width="3" stroke-linecap="round"/><circle cx="6" cy="34" r="3.5" fill="#FFFFFF" stroke="#20241F" stroke-width="2"/><circle cx="16" cy="34" r="3.5" fill="#FFFFFF" stroke="#20241F" stroke-width="2"/><circle cx="26" cy="34" r="3.5" fill="#FFFFFF" stroke="#20241F" stroke-width="2"/><circle cx="36" cy="34" r="3.5" fill="#FFFFFF" stroke="#20241F" stroke-width="2"/><circle cx="46" cy="34" r="3.5" fill="#FFFFFF" stroke="#20241F" stroke-width="2"/><circle cx="56" cy="34" r="3.5" fill="#FFFFFF" stroke="#20241F" stroke-width="2"/><circle cx="6" cy="16" r="5" fill="#C8553D"/></g><circle cx="6" cy="16" r="5" fill="#C8553D"><animateTransform attributeName="transform" type="translate" values="0 0;48 0;48 0;0 0" keyTimes="0;0.45;0.55;1" dur="6s" repeatCount="indefinite"/></circle><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;1;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></g></g>
+<text x="60" y="970" font-size="36" fill="#20241F" font-weight="700">动量</text>
+<text x="60" y="1030" font-size="27" fill="#20241F">借历史速度，</text>
+<text x="60" y="1064" font-size="27" fill="#20241F">冲过小坑</text>
+<rect x="384" y="844" width="330" height="306" rx="18" fill="#FFFFFF" stroke="#E7DFCF" stroke-width="1.5"/>
+<rect x="406" y="866" width="42" height="32" rx="8" fill="#F6E7D8"/>
+<text x="427" y="889.2" font-size="20" fill="#B84C33" font-weight="600" text-anchor="middle">06</text>
+<g transform="translate(624 860)"><g><g><rect x="14" y="4" width="36" height="56" rx="8" fill="none" stroke="#20241F" stroke-width="3"/><line x1="28" y1="10" x2="36" y2="10" stroke="#20241F" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="34" r="10" fill="none" stroke="#C8553D" stroke-width="3"/><path d="M27 34 L31 38 L38 29" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="34" r="13" fill="none" stroke="#C8553D" stroke-width="1.5" opacity="0.25"/></g><circle cx="32" cy="34" r="13" fill="none" stroke="#C8553D" stroke-width="1.5" opacity="0.25"><animate attributeName="opacity" values="0.15;0.5;0.15" dur="2.6s" repeatCount="indefinite"/></circle><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;0.72;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/></g></g>
+<text x="408" y="970" font-size="36" fill="#20241F" font-weight="700">收敛</text>
+<text x="408" y="1030" font-size="27" fill="#20241F">看验证集，</text>
+<text x="408" y="1064" font-size="27" fill="#20241F">别只看训练损失</text>
+<g transform="translate(36 196)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<rect x="24" y="26" width="40" height="4" fill="#C8553D" rx="2"/>
+<text x="24" y="60" font-size="18" fill="#FFF9EE" font-weight="600">一句话要点</text>
+<text x="24" y="104" font-size="27" fill="#FFF9EE" font-weight="500">损失是方向盘；</text>
+<text x="24" y="134" font-size="27" fill="#FFF9EE" font-weight="500">方向错了，</text>
+<text x="24" y="164" font-size="27" fill="#FFF9EE" font-weight="500">跑得越快越糟。</text>
+<text x="24" y="282" font-size="18" fill="#FFF9EE">刷新复位</text>
+<text x="306" y="296" font-size="70" fill="#FFF9EE" font-weight="700" text-anchor="end" opacity="0.14">01</text>
+</g>
+</g>
+<g transform="translate(384 196)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<rect x="24" y="26" width="40" height="4" fill="#C8553D" rx="2"/>
+<text x="24" y="60" font-size="18" fill="#FFF9EE" font-weight="600">一句话要点</text>
+<text x="24" y="104" font-size="27" fill="#FFF9EE" font-weight="500">负梯度是下山路；</text>
+<text x="24" y="134" font-size="27" fill="#FFF9EE" font-weight="500">方向对了，</text>
+<text x="24" y="164" font-size="27" fill="#FFF9EE" font-weight="500">步子才稳。</text>
+<text x="24" y="282" font-size="18" fill="#FFF9EE">刷新复位</text>
+<text x="306" y="296" font-size="70" fill="#FFF9EE" font-weight="700" text-anchor="end" opacity="0.14">02</text>
+</g>
+</g>
+<g transform="translate(36 520)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<rect x="24" y="26" width="40" height="4" fill="#C8553D" rx="2"/>
+<text x="24" y="60" font-size="18" fill="#FFF9EE" font-weight="600">一句话要点</text>
+<text x="24" y="104" font-size="27" fill="#FFF9EE" font-weight="500">学习率是步长；</text>
+<text x="24" y="134" font-size="27" fill="#FFF9EE" font-weight="500">先大后小，</text>
+<text x="24" y="164" font-size="27" fill="#FFF9EE" font-weight="500">别跨过谷底。</text>
+<text x="24" y="282" font-size="18" fill="#FFF9EE">刷新复位</text>
+<text x="306" y="296" font-size="70" fill="#FFF9EE" font-weight="700" text-anchor="end" opacity="0.14">03</text>
+</g>
+</g>
+<g transform="translate(384 520)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<rect x="24" y="26" width="40" height="4" fill="#C8553D" rx="2"/>
+<text x="24" y="60" font-size="18" fill="#FFF9EE" font-weight="600">一句话要点</text>
+<text x="24" y="104" font-size="27" fill="#FFF9EE" font-weight="500">批次决定噪声；</text>
+<text x="24" y="134" font-size="27" fill="#FFF9EE" font-weight="500">太小抖，</text>
+<text x="24" y="164" font-size="27" fill="#FFF9EE" font-weight="500">太大慢。</text>
+<text x="24" y="282" font-size="18" fill="#FFF9EE">刷新复位</text>
+<text x="306" y="296" font-size="70" fill="#FFF9EE" font-weight="700" text-anchor="end" opacity="0.14">04</text>
+</g>
+</g>
+<g transform="translate(36 844)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<rect x="24" y="26" width="40" height="4" fill="#C8553D" rx="2"/>
+<text x="24" y="60" font-size="18" fill="#FFF9EE" font-weight="600">一句话要点</text>
+<text x="24" y="104" font-size="27" fill="#FFF9EE" font-weight="500">动量看历史方向；</text>
+<text x="24" y="134" font-size="27" fill="#FFF9EE" font-weight="500">别被局部坑</text>
+<text x="24" y="164" font-size="27" fill="#FFF9EE" font-weight="500">困住。</text>
+<text x="24" y="282" font-size="18" fill="#FFF9EE">刷新复位</text>
+<text x="306" y="296" font-size="70" fill="#FFF9EE" font-weight="700" text-anchor="end" opacity="0.14">05</text>
+</g>
+</g>
+<g transform="translate(384 844)">
+<g opacity="0.001">
+<animate attributeName="opacity" begin="click" dur="0.3s" values="0.001;1" fill="freeze" restart="never"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#20241F"/>
+<rect x="0" y="0" width="330" height="306" rx="18" fill="#FFFFFF" fill-opacity="0.001"/>
+<rect x="24" y="26" width="40" height="4" fill="#C8553D" rx="2"/>
+<text x="24" y="60" font-size="18" fill="#FFF9EE" font-weight="600">一句话要点</text>
+<text x="24" y="104" font-size="27" fill="#FFF9EE" font-weight="500">收敛看验证集；</text>
+<text x="24" y="134" font-size="27" fill="#FFF9EE" font-weight="500">训练降了，</text>
+<text x="24" y="164" font-size="27" fill="#FFF9EE" font-weight="500">未必泛化好。</text>
+<text x="24" y="282" font-size="18" fill="#FFF9EE">刷新复位</text>
+<text x="306" y="296" font-size="70" fill="#FFF9EE" font-weight="700" text-anchor="end" opacity="0.14">06</text>
+</g>
+</g>
+<line x1="36" y1="1186" x2="714" y2="1186" stroke="#E7DFCF" stroke-width="1"/>
+<text x="36" y="1208" font-size="18" fill="#6F6555" font-weight="600" letter-spacing="2">当前讲解</text>
+<text x="36" y="1230" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="1;0.72;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>损失是方向盘</text>
+<text x="387" y="1230" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;1;0.72;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>梯度指向最陡方向</text>
+<text x="36" y="1252" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>学习率决定步长</text>
+<text x="387" y="1252" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;1;0.72;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>批次决定噪声</text>
+<text x="36" y="1274" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;1;0.72" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>动量看历史</text>
+<text x="387" y="1274" font-size="20" fill="#20241F" font-weight="500" opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;0.72;0.72;0.72;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333" dur="24s" repeatCount="indefinite" calcMode="discrete"/>收敛看验证集</text>
+<line x1="36" y1="1304" x2="714" y2="1304" stroke="#EEE7D9" stroke-width="1"/>
+</svg>
