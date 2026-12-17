@@ -108,6 +108,7 @@ docs/images/             # README 与作品页截图
 
 - 作品广场：https://aigcbox.com.cn/#works
 - 交互预览：https://aigcbox.com.cn/works/wechat-svg-infographic/preview.html
+- reveal.js 六卡同步演示：https://aigcbox.com.cn/works/wechat-svg-infographic/reveal-demo.html
 - 作者：https://aigcbox.com.cn/
 
 ## License
